@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-12-11T09:04:37.630134+00:00",
+  "generated_at": "2026-12-11T21:03:22.231679+00:00",
   "date_range": {
     "start": "2026-11-11",
     "end": "2026-12-11"
   },
-  "total_articles": 16,
+  "total_articles": 18,
   "prefecture_summary": {
-    "全国（都道府県不明）": 13,
+    "全国（都道府県不明）": 14,
+    "埼玉県": 1,
     "神奈川県": 1,
     "大分県": 1,
     "北海道": 1
@@ -30,6 +31,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "共同通信PRワイヤー"
+    },
+    {
+      "articleId": "gnews_6116279325948e5e",
+      "headline": "麻しん及び風しん流行情報 - 埼玉県",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-09T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GMkltaVQ0OWVFbVpXV1JYZGR0cXYxNGlIYktTYkItMnF5cURpdzEwQlNrLVl4amdfVWRCMXdGSkRTV2h5Z0hDcjZLdUowSGREWkdCcmctVmhZRGFmU3E2clBSY1pfQnhYUUJkWHdR?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "埼玉県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "埼玉県"
     },
     {
       "articleId": "gnews_540321dff30d3c71",
@@ -70,6 +90,25 @@
       "sourceName": "読売新聞"
     },
     {
+      "articleId": "gnews_0e7a1a83b1f70cfc",
+      "headline": "子どものはしか、治ったはずが 数年間ウイルス潜伏、歩行や会話困難に - 朝日新聞",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-02T20:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XeWpFYkpKLXlVbEhPUUVOSEtIYlU3R3lPX0JPcm9GbWM4ZklXNEFVZzBGQW9TZTd2QVo1M0tBQmRPRlAtS3FJTmhWbFJUZ3drZFNHLVlmX29FZEN0?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "朝日新聞"
+    },
+    {
       "articleId": "gnews_98ec1dc6f369f1bf",
       "headline": "川崎市風しん対策事業 - 川崎市",
       "headlineTranslated": "",
@@ -87,25 +126,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "川崎市"
-    },
-    {
-      "articleId": "gnews_77247a7d6a245dc1",
-      "headline": "感染症情報について - 市川市",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ekR4RlRZbEdnQmhPa1JKdTg4LUxVZnRLeXVsSUdSaTlZYnlIcEVwd1dJQ1RHMk9yUldZQURSMFBZZHlFb1ZOcTdtRkd6R19DeFNlSDFrVk5VZw?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "市川市"
     },
     {
       "articleId": "gnews_bf41f5929ae63227",
@@ -229,6 +249,25 @@
       "sourceName": "Yahoo!ニュース"
     },
     {
+      "articleId": "gnews_11ff7b03fbba697c",
+      "headline": "米国が麻疹排除認定を喪失、感染者5,739人超・ペンシルベニア州で8人死亡とグリフィン氏 - BigGo ファイナンス",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-21T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDek10WTBlaFRTUmMtcTk0eUE3MDNielhaWlZKNG0yTnA2Mk9KVThHNTFsanI3aWVIbTNidGNlc0lSa3g0cXE5YWV4c3dCLThsU1hYa01MeW95UQ?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BigGo ファイナンス"
+    },
+    {
       "articleId": "gnews_8e8cb8037bab5099",
       "headline": "Fees planned for off-season Mt. Fuji rescues - NHKニュース",
       "headlineTranslated": "",
@@ -267,13 +306,13 @@
       "sourceName": "BBC"
     },
     {
-      "articleId": "gnews_1454afb13c51847d",
-      "headline": "医療 ＞ 感染症・疾病関連 ＞ 麻しん関連 ＞ 麻しん最新情報（令和8年11月17日更新） - WAM NET",
+      "articleId": "gnews_a344fbb36a24561c",
+      "headline": "アメリカが「はしか排除国」の地位失う、今年の感染者は１９９１年以来最多…背景にワクチン接種率の低下 - 読売新聞",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-18T01:28:42+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TTjBOcjg4REtLZHlDMTBOc3RVQnIwVGpIZ1FBSFNvRlNWTmQzNEVpMXFnUHRNcGJvcWMzR2QzWUVrVjExOG1Vci1LUVZQOGpvVVBMaXE2U0pjbFBmY3dkNTZzX2dwT3VqNUJ6NlFScHVsMDQ?oc=5",
+      "publishedTimestamp": "2026-11-18T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XYTBGaEdNNXJDQ2hIVWdLYlF5NjZIbzBUUmdPd0ZpRm9VYW43TDNFa1BlSXJ6OG9ISS1VMk5BbjdOWUZQU0ZWSzBBbmRuR2lfUXB0a2tTallNRDBBU2NISlhkeERaOHdfUGgtbEVB?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
@@ -283,7 +322,7 @@
         "全国（都道府県不明）"
       ],
       "dataSource": "Google News",
-      "sourceName": "WAM NET"
+      "sourceName": "読売新聞"
     },
     {
       "articleId": "gnews_8cba41c4c3c2bfb3",
