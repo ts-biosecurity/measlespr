@@ -1,36 +1,66 @@
 {
-  "generated_at": "2026-12-11T21:03:22.231679+00:00",
+  "generated_at": "2026-12-12T09:03:32.928288+00:00",
   "date_range": {
-    "start": "2026-11-11",
-    "end": "2026-12-11"
+    "start": "2026-11-12",
+    "end": "2026-12-12"
   },
-  "total_articles": 18,
+  "total_articles": 20,
   "prefecture_summary": {
-    "全国（都道府県不明）": 14,
+    "神奈川県": 2,
+    "東京都": 1,
     "埼玉県": 1,
-    "神奈川県": 1,
+    "全国（都道府県不明）": 15,
     "大分県": 1,
     "北海道": 1
   },
   "articles": [
     {
-      "articleId": "gnews_64f8ddcfb991447f",
-      "headline": "遺伝子増幅を必要としない、麻疹ウイルスの超高感度検出技術を開発 - 共同通信PRワイヤー",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-10T05:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xTDd4Tk84NEMwaHlBbnBPMUlKbnc0cHkwMTJHNGNqbnZjRGlEYnN1eXhYVHNTTHlDcjFQV2psX3VQUFFpV0NKMXlPOUpjVmUwYnpoa3BPOEE4UWc?oc=5",
+      "articleId": "aHR0cHM6Ly93d3cua3lvZG8uY28uanAvcHIvMjAyNi0xMi0xMF80MDU1NTk0Lw==",
+      "headline": "遺伝子増幅を必要としない、麻疹ウイルスの超高感度検出技術を開発",
+      "headlineTranslated": "Develops ultra-high-sensitivity detection technology for measles virus that does not require gene amplification.",
+      "summary": "Measles virus detection achieved via an ultra-high-sensitivity sandwich ELISA using Thio-NAD cycling (TN-cyclon) amplification, enabling direct antigen detection without gene amplification. Monoclonal antibodies targeting the conserved MeV-N core region (NCORE) were developed to recognize vaccine and circulating genotypes (A, B3, D8, D3) with no cross-reactivity to rubella or mumps. The optimal antibody pair, combined with TN-cyclon enhancement, yielded ~41-fold higher sensitivity than conventional ELISA, with a detection limit of 9.31×10^3 copies/mL. This approach eliminates RNA extraction, potentially strengthening surveillance in public health laboratories during outbreaks, complementing IgM serology and RT-PCR. In addition to ELISA, the antibody set enables immunostaining and immunoprecipitation, supporting broader research use. Published 2026-12-10 in Frontiers in Cellular and Infection Microbiology by researchers from NIID/JIHS, Waseda University, Kitasato University, University of Tokyo, Yokohama City University, and Kant Chemical (Japan).",
+      "summaryOriginal": "Measles virus detection achieved via an ultra-high-sensitivity sandwich ELISA using Thio-NAD cycling (TN-cyclon) amplification, enabling direct antigen detection without gene amplification. Monoclonal antibodies targeting the conserved MeV-N core region (NCORE) were developed to recognize vaccine and circulating genotypes (A, B3, D8, D3) with no cross-reactivity to rubella or mumps. The optimal antibody pair, combined with TN-cyclon enhancement, yielded ~41-fold higher sensitivity than conventional ELISA, with a detection limit of 9.31×10^3 copies/mL. This approach eliminates RNA extraction, potentially strengthening surveillance in public health laboratories during outbreaks, complementing IgM serology and RT-PCR. In addition to ELISA, the antibody set enables immunostaining and immunoprecipitation, supporting broader research use. Published 2026-12-10 in Frontiers in Cellular and Infection Microbiology by researchers from NIID/JIHS, Waseda University, Kitasato University, University of Tokyo, Yokohama City University, and Kant Chemical (Japan).",
+      "publishedTimestamp": "2026-12-10T05:09:54+00:00",
+      "sourceUrl": "https://www.kyodo.co.jp/pr/2026-12-10_4055594/",
       "originalLanguage": "JAPANESE",
       "diseases": [
-        "Measles"
+        "Rubella",
+        "Measles",
+        "Mumps"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "Tokyo Prefecture",
+          "lat": 35.6895,
+          "lon": 139.69171
+        },
+        {
+          "name": "Yokohama",
+          "lat": 35.43333,
+          "lon": 139.65
+        },
+        {
+          "name": "Tokyo",
+          "lat": 35.6895,
+          "lon": 139.69171
+        },
+        {
+          "name": "Kanagawa",
+          "lat": 35.41667,
+          "lon": 139.33333
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
+      ],
       "prefectures": [
-        "全国（都道府県不明）"
+        "神奈川県",
+        "東京都"
       ],
-      "dataSource": "Google News",
-      "sourceName": "共同通信PRワイヤー"
+      "dataSource": "BlueDot",
+      "sourceName": ""
     },
     {
       "articleId": "gnews_6116279325948e5e",
@@ -50,6 +80,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "埼玉県"
+    },
+    {
+      "articleId": "gnews_9147e04731255ade",
+      "headline": "米国、麻疹排除国の地位を失う瀬戸際に｜CareNet.com - CareNet.com",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-09T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zOE9BdEV2NVptRDBEQWdPVHk0MGFFM3BPWUgwUUpyVk5KVGs3Sy1mMF9YTE95ekxwZEVBVTdILUM4ZGVnNC1WcmRoRUlSWTdBNmdOZVh4dFRhZw?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "CareNet.com"
     },
     {
       "articleId": "gnews_540321dff30d3c71",
@@ -90,25 +139,6 @@
       "sourceName": "読売新聞"
     },
     {
-      "articleId": "gnews_0e7a1a83b1f70cfc",
-      "headline": "子どものはしか、治ったはずが 数年間ウイルス潜伏、歩行や会話困難に - 朝日新聞",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-02T20:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XeWpFYkpKLXlVbEhPUUVOSEtIYlU3R3lPX0JPcm9GbWM4ZklXNEFVZzBGQW9TZTd2QVo1M0tBQmRPRlAtS3FJTmhWbFJUZ3drZFNHLVlmX29FZEN0?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "朝日新聞"
-    },
-    {
       "articleId": "gnews_98ec1dc6f369f1bf",
       "headline": "川崎市風しん対策事業 - 川崎市",
       "headlineTranslated": "",
@@ -126,6 +156,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "川崎市"
+    },
+    {
+      "articleId": "gnews_58f16c7250216d53",
+      "headline": "なぜ米国で麻疹が復活したのか－排除認定取り消しが映す米国社会の課題 - ニッセイ基礎研究所",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-30T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93NzZDZkRLNFVGSW5PclZYWEtla3NRZHZZSlExTXdoZVRUcXV6MU1qSGRobTlTV1JHQ25CalEwSjhDZ0ZReXQtSkVuZGZBa3BxQWsydkpPQjNLVGZ5YTdBSEMybDNRWEdLQ2h5bGhyQdIBf0FVX3lxTE8zX2I2czJKNzVhYnllRVgyelVUblNIeUM3T2k2VEFOU3owMFBMTVEzZlNYX3lwR1M4akhHQjFVRGttYkNTdzJnLXBCRFhrQ3lrMGU1cW9LcW9ubkxJRG5XYXZmaUZuX0NRMEZZX1M2WnltbFIybXhkSmdVMHBYNkk?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ニッセイ基礎研究所"
     },
     {
       "articleId": "gnews_bf41f5929ae63227",
@@ -304,6 +353,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "BBC"
+    },
+    {
+      "articleId": "gnews_980a5b08ae68a4ff",
+      "headline": "アメリカで麻疹が再流行、「排除国」認定を失った背景とは - ニューズウィーク日本版",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-19T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14M3hSLTNyUEJzTmd4ajR4QkxBRlZHX2s3ckwxQnhqZ3VBZm9idXVjX3JYcnpZTlNuWS0yVHIxcU1IYzQ3aWxpX1FONmgwaGVIWXJfcl9DMElTX045aV9HTGQ3WHVVajQ?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ニューズウィーク日本版"
     },
     {
       "articleId": "gnews_a344fbb36a24561c",
