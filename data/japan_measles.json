@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T09:04:56.028695+00:00",
+  "generated_at": "2026-12-14T21:03:33.843220+00:00",
   "date_range": {
     "start": "2026-11-14",
     "end": "2026-12-14"
   },
-  "total_articles": 17,
+  "total_articles": 18,
   "prefecture_summary": {
-    "全国（都道府県不明）": 11,
+    "全国（都道府県不明）": 12,
     "東京都": 2,
     "神奈川県": 2,
     "埼玉県": 1,
@@ -14,6 +14,61 @@
     "北海道": 1
   },
   "articles": [
+    {
+      "articleId": "aHR0cHM6Ly93d3cuamlqaS5jb20vamMvYXJ0aWNsZT9rPTIwMjYxMjE0MDEwNjA=",
+      "headline": "おたふくかぜ、来年度定期接種化へ　３種混合ワクチンなど使用 -- 厚労省：時事ドットコム",
+      "headlineTranslated": "Mumps to Become a Routine Vaccination Next Fiscal Year; Trivalent Vaccine, Among Others, to Be Used — Health Ministry | Jiji.com",
+      "summary": "Japan’s Health Ministry decided on December 14, 2026, to make mumps vaccination part of the routine immunization schedule, following approval by an expert panel. Vaccination is planned to begin in April 2027 and will generally be publicly funded. The first dose will be given at age 1; the second at age 5 or older but before age 7. Families may choose either a mumps-only vaccine or the newly approved trivalent measles-mumps-rubella (MMR) vaccine, Mimulit (Daiichi Sankyo), approved in May 2026. The panel considered Mimulit suitable for routine use, noting that aseptic meningitis was not observed as an adverse reaction in its clinical trials. A previous MMR vaccine introduced into Japan’s routine measles program in 1989 was discontinued in 1993 after serious adverse reactions, including numerous cases of aseptic meningitis. The article reports no outbreak or case counts.",
+      "summaryOriginal": "Japan’s Health Ministry decided on December 14, 2026, to make mumps vaccination part of the routine immunization schedule, following approval by an expert panel. Vaccination is planned to begin in April 2027 and will generally be publicly funded. The first dose will be given at age 1; the second at age 5 or older but before age 7. Families may choose either a mumps-only vaccine or the newly approved trivalent measles-mumps-rubella (MMR) vaccine, Mimulit (Daiichi Sankyo), approved in May 2026. The panel considered Mimulit suitable for routine use, noting that aseptic meningitis was not observed as an adverse reaction in its clinical trials. A previous MMR vaccine introduced into Japan’s routine measles program in 1989 was discontinued in 1993 after serious adverse reactions, including numerous cases of aseptic meningitis. The article reports no outbreak or case counts.",
+      "publishedTimestamp": "2026-12-14T09:25:00+00:00",
+      "sourceUrl": "https://www.jiji.com/jc/article?k=2026121401060",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Rubella",
+        "Measles",
+        "Mumps"
+      ],
+      "locations": [
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
+      ],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "BlueDot",
+      "sourceName": ""
+    },
+    {
+      "articleId": "aHR0cHM6Ly93d3cuc2Fua2VpLmNvbS9hcnRpY2xlLzIwMjYxMjE0LU9TN1hFT1BUWEJORkhQNVpKTkYyTEdTMlBJLw==",
+      "headline": "子供のおたふくかぜワクチンとRSウイルス抗体薬、27年度から公費負担の定期接種に",
+      "headlineTranslated": "Children’s mumps vaccine and RSV antibody drug to become publicly funded routine immunizations from fiscal 2027",
+      "summary": "Japan’s Ministry of Health plans to add children’s mumps vaccination and an RSV antibody drug for infants to publicly funded routine immunizations from fiscal 2027; the policy was approved by an immunization committee on December 14, 2026. Mumps, caused by mumps virus and spread through droplets or contact, can cause swollen salivary glands and fever, and sometimes hearing loss, orchitis, or oophoritis. Children are to receive two doses, at age 1 and before starting school, using either the combined measles-mumps-rubella (MMR) vaccine or a mumps-only vaccine. At implementation, unvaccinated children aged 2 or older who have not yet started school will also be eligible. RSV infection can cause cold-like symptoms or pneumonia. An antibody drug that suppresses the virus will be available for children under 1; families may choose it or routine RSV vaccination during pregnancy, introduced in fiscal 2026 to protect newborns.",
+      "summaryOriginal": "Japan’s Ministry of Health plans to add children’s mumps vaccination and an RSV antibody drug for infants to publicly funded routine immunizations from fiscal 2027; the policy was approved by an immunization committee on December 14, 2026. Mumps, caused by mumps virus and spread through droplets or contact, can cause swollen salivary glands and fever, and sometimes hearing loss, orchitis, or oophoritis. Children are to receive two doses, at age 1 and before starting school, using either the combined measles-mumps-rubella (MMR) vaccine or a mumps-only vaccine. At implementation, unvaccinated children aged 2 or older who have not yet started school will also be eligible. RSV infection can cause cold-like symptoms or pneumonia. An antibody drug that suppresses the virus will be available for children under 1; families may choose it or routine RSV vaccination during pregnancy, introduced in fiscal 2026 to protect newborns.",
+      "publishedTimestamp": "2026-12-14T08:54:05+00:00",
+      "sourceUrl": "https://www.sankei.com/article/20261214-OS7XEOPTXBNFHP5ZJNF2LGS2PI/",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Rubella",
+        "Measles",
+        "Respiratory Syncytial Virus (RSV) Infection",
+        "Mumps"
+      ],
+      "locations": [
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
+      ],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "BlueDot",
+      "sourceName": ""
+    },
     {
       "articleId": "aHR0cHM6Ly93d3cuNDduZXdzLmpwLzE1Mzc3NDk5Lmh0bWw=",
       "headline": "おたふくかぜ、定期接種へ　27年度、RS抗体薬も",
@@ -41,25 +96,6 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_9daec0d4988120eb",
-      "headline": "米国の麻疹、2026年の確定例は7,828例 CDCが統一基準で関連死亡を17例に更新 - 国際医療について考える - Howl.Link",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-13T14:33:47+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5FMXFRemtTUzNTUW9DdDVPb0thWTdraFRvSzVzZkUtSnVzZFJ2UzRjbVJtYjI2RGo5OHE4?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Howl.Link"
     },
     {
       "articleId": "gnews_d7412517d1e580fe",
@@ -141,8 +177,8 @@
         }
       ],
       "prefectures": [
-        "神奈川県",
-        "東京都"
+        "東京都",
+        "神奈川県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -307,25 +343,6 @@
       "sourceName": "札幌市"
     },
     {
-      "articleId": "gnews_8e63d98fcc30ab81",
-      "headline": "失うべくして失った米国の「麻疹排除国」認定 反ワクチンの「犬笛」で失ったもの（片瀬ケイ） - エキスパート - Yahoo!ニュース",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-21T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2JVbVhtTkNNRTQtbFN3dEhYdldXYUpxaVFkR3ZLRVJ5cEczZ2NzQmJkU1hGMnl1U1ROZzNkeUpVdk9iTjhHTWhPOVpyNTFCcGpBN2h2UnViTUxBS3k3X0ZqX2syT0lsLThmUXFzN3NuN3RaRm8zUmdudWtVY01EcnViMS0tSnRj?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Yahoo!ニュース"
-    },
-    {
       "articleId": "gnews_8e8cb8037bab5099",
       "headline": "Fees planned for off-season Mt. Fuji rescues - NHKニュース",
       "headlineTranslated": "",
@@ -362,6 +379,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "BBC"
+    },
+    {
+      "articleId": "gnews_1454afb13c51847d",
+      "headline": "医療 ＞ 感染症・疾病関連 ＞ 麻しん関連 ＞ 麻しん最新情報（令和8年11月17日更新） - WAM NET",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-18T01:28:42+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TTjBOcjg4REtLZHlDMTBOc3RVQnIwVGpIZ1FBSFNvRlNWTmQzNEVpMXFnUHRNcGJvcWMzR2QzWUVrVjExOG1Vci1LUVZQOGpvVVBMaXE2U0pjbFBmY3dkNTZzX2dwT3VqNUJ6NlFScHVsMDQ?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "WAM NET"
     },
     {
       "articleId": "gnews_8cba41c4c3c2bfb3",
