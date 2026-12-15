@@ -2440,13 +2440,23 @@ const ALL_DATA = [
     "渡航歴": "不明",
     "渡航歴詳細": "",
     "_generated_hash": "2549536d22fbdc62d8ff27ed3eabbc0f9f24627c64ba462a37d40043f2115ff0"
+  },
+  {
+    "ファイル名": "261214_長野県.pdf",
+    "発出日": "2026-12-14",
+    "発出機関": "長野県",
+    "概要": "長野県で患者に麻しん発生。接触者の特定・健康観察を実施中。",
+    "元情報のURL": "https://www.pref.nagano.lg.jp/shippei-kansen/happyou/documents/1215press.pdf",
+    "渡航歴": "不明",
+    "渡航歴詳細": "",
+    "_generated_hash": "01fe939e0f762142326dcaaa848874882089aaa6d3eaf7b4332806f6a7122fea"
   }
 ];
 
 const TODAY = new Date();
 // データ反映・巡回試行・全自治体巡回成功を区別。未記録の時刻は推測しない。
-const LAST_UPDATED = "2026-12-15 06:14 JST";
-const SYNC_STATUS = {"last_data_updated": "2026-10-05 12:21 JST", "last_attempted": "2026-12-15 06:14 JST", "status": "success", "scope": "all", "full_success_recorded": true};
+const LAST_UPDATED = "2026-12-15 16:17 JST";
+const SYNC_STATUS = {"last_data_updated": "2026-12-15 16:17 JST", "last_attempted": "2026-12-15 16:17 JST", "status": "success", "scope": "all", "full_success_recorded": true};
 const lastSuccessLabel = SYNC_STATUS.full_success_recorded ? '全自治体巡回成功' : '巡回成功（対象未記録）';
 document.getElementById('sub-date').textContent = `データ反映：${SYNC_STATUS.last_data_updated || '記録開始前'} / ${lastSuccessLabel}：${LAST_UPDATED || '未記録'}`;
 const syncStatusEl = document.getElementById('sync-status');
