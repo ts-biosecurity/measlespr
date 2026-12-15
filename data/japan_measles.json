@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-15T09:04:26.105864+00:00",
+  "generated_at": "2026-12-15T21:03:23.822866+00:00",
   "date_range": {
     "start": "2026-11-15",
     "end": "2026-12-15"
   },
-  "total_articles": 21,
+  "total_articles": 24,
   "prefecture_summary": {
+    "長野県": 3,
     "全国（都道府県不明）": 15,
     "東京都": 2,
     "神奈川県": 2,
@@ -14,6 +15,79 @@
     "北海道": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_bac6f69a036c7cd2",
+      "headline": "20代男性が麻しん=はしかに感染 列車で移動しスーパーも利用 不特定の人と接触している可能性 麻しんウイルスは非常に感染力が強いとして松本市が注意を呼びかけ 長野（ＳＢＣ信越放送） - Yahoo!ニュース",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-15T09:29:14+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EUllNWEk3eHJwSXRNWXdDTEE3Q1RGTFAxeEV1S05OOFdXd2xGemIzNE02Yk5ySHNSWFhYUmJlUjgwa2ZXYXpEMnNOT245bndvZUNVNkVDUFFVU1NmZURPalZoRVFUUzRzMXc0NU1OWVluM1pyUVVaVlVfdEpfWk0?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Yahoo!ニュース"
+    },
+    {
+      "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNTkzNTk=",
+      "headline": "20代男性が麻しん（はしか）に感染　列車で移動しスーパーも利用　不特定の人と接触している可能性　麻しんウイルスは非常に感染力が強いとして松本市が注意を呼びかけ　長野",
+      "headlineTranslated": "Man in His 20s Infected With Measles; Traveled by Train and Visited a Supermarket, Possibly Coming Into Contact With the Public—Matsumoto City, Nagano, Urges Caution, Warning That the Virus Is Highly Contagious",
+      "summary": "Matsumoto City, Nagano Prefecture, warned the public on December 15, 2026, after a man in his 20s was reported with measles. He developed symptoms on December 11, and a medical institution in Matsumoto notified the city on December 14. While potentially infectious on December 11, he traveled on both a limited express train and local trains and visited a supermarket, where he may have come into contact with members of the public. The city emphasized that measles is highly contagious and urged caution. The article gives no specific symptoms, laboratory test results, infection source, or death information.",
+      "summaryOriginal": "Matsumoto City, Nagano Prefecture, warned the public on December 15, 2026, after a man in his 20s was reported with measles. He developed symptoms on December 11, and a medical institution in Matsumoto notified the city on December 14. While potentially infectious on December 11, he traveled on both a limited express train and local trains and visited a supermarket, where he may have come into contact with members of the public. The city emphasized that measles is highly contagious and urged caution. The article gives no specific symptoms, laboratory test results, infection source, or death information.",
+      "publishedTimestamp": "2026-12-15T09:28:00+00:00",
+      "sourceUrl": "https://newsdig.tbs.co.jp/articles/-/3159359",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [
+        {
+          "name": "Nagano-ken",
+          "lat": 36.13464,
+          "lon": 138.04077
+        },
+        {
+          "name": "Matsumoto",
+          "lat": 36.23333,
+          "lon": 137.96667
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
+      ],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "BlueDot",
+      "sourceName": ""
+    },
+    {
+      "articleId": "gnews_f2ea56a8abc88cc5",
+      "headline": "20代男性が麻しん＝はしかに感染 列車で移動しスーパーも利用 不特定の人と接触している可能性 麻しんウイルスは非常に感染力が強いとして松本市が注意を呼びかけ 長野 | SBC NEWS | 長野のニュース | SBC信越放送 - TBS NEWS DIG",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-15T09:28:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUNUZqRkZYb1BkdTNmeEJxcWEwT050eWQtbEF1OVhvMWwwOXNfSXVqOVJ0VDh6ZlBVeWt3QldOdGMzTDVNemZDbEtyT0JIeUlRN3FSLTZCMnNQUQ?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TBS NEWS DIG"
+    },
     {
       "articleId": "gnews_78896ea936a59afa",
       "headline": "Tax-free shopping in Japan - NHKニュース",
@@ -196,8 +270,8 @@
         }
       ],
       "prefectures": [
-        "神奈川県",
-        "東京都"
+        "東京都",
+        "神奈川県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -239,25 +313,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "WAM NET"
-    },
-    {
-      "articleId": "gnews_737cc60978c798ab",
-      "headline": "新型コロナ、エムポックス、麻疹…感染症の発生動向は分かりやすく国民に示して - 読売新聞",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-03T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX1JMdW9oU2NGZHJRdi1xZ3RxNExuTU1OS2RWRWliRzIzYzRERlowdEhJdF9ueTlJR0dzTVRCTDVFa2F2OXBJbk9GLXZLQUZ1WDB6VE42aG05MnpUeWVfajZzVFFzcnJ6R3V6dGctWDRFZVZHbG80LXM5dWFVSzZXdG1vOGFXOGJpRjNKZWFRNA?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "読売新聞"
     },
     {
       "articleId": "gnews_98ec1dc6f369f1bf",
@@ -341,6 +396,25 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
+    },
+    {
+      "articleId": "gnews_a13d11c25792bbac",
+      "headline": "米国が麻疹撲滅国としての地位を失うなど、その他の健康関連ニュース - World Economic Forum",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-24T15:34:05+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV1d5T3VBOEFYZGRHMk4zUUZidlVKN1RzSVlFUVpDTzJ3X2JrZ19aZDlHaHlVZDlXb3NRUUxOel9fZ3BvUno4MDJIUXhvdnp5dXNtSUxRMndsb0tOU0VjQ3l6QURXUGV5b2dfcktlLVJtWWppdjhWWHV5S3lTT0dKbE5uYXJUR1FXbGR2bC1wWGVMWFdQUElVUzZWSjZKOVNhclBQWjNCbEkzQUNSdFB0Z1IzMGlCVnQzLWc?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "World Economic Forum"
     },
     {
       "articleId": "gnews_fb545ba26a5443df",
