@@ -1,39 +1,20 @@
 {
-  "generated_at": "2026-12-16T09:03:41.175638+00:00",
+  "generated_at": "2026-12-16T21:02:21.839294+00:00",
   "date_range": {
     "start": "2026-11-16",
     "end": "2026-12-16"
   },
-  "total_articles": 23,
+  "total_articles": 25,
   "prefecture_summary": {
+    "全国（都道府県不明）": 14,
     "長野県": 3,
-    "全国（都道府県不明）": 15,
     "東京都": 2,
-    "神奈川県": 1,
+    "神奈川県": 3,
     "埼玉県": 1,
-    "大分県": 1,
+    "大分県": 2,
     "北海道": 1
   },
   "articles": [
-    {
-      "articleId": "gnews_bac6f69a036c7cd2",
-      "headline": "20代男性が麻しん=はしかに感染 列車で移動しスーパーも利用 不特定の人と接触している可能性 麻しんウイルスは非常に感染力が強いとして松本市が注意を呼びかけ 長野（ＳＢＣ信越放送） - Yahoo!ニュース",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-16T06:40:27+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EUllNWEk3eHJwSXRNWXdDTEE3Q1RGTFAxeEV1S05OOFdXd2xGemIzNE02Yk5ySHNSWFhYUmJlUjgwa2ZXYXpEMnNOT245bndvZUNVNkVDUFFVU1NmZURPalZoRVFUUzRzMXc0NU1OWVluM1pyUVVaVlVfdEpfWk0?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Yahoo!ニュース"
-    },
     {
       "articleId": "gnews_53fd17ec4e7027b0",
       "headline": "医療 ＞ 感染症・疾病関連 ＞ 麻しん関連 ＞ 麻しん最新情報（令和8年12月15日更新） - WAM NET",
@@ -52,6 +33,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "WAM NET"
+    },
+    {
+      "articleId": "gnews_bac6f69a036c7cd2",
+      "headline": "20代男性が麻しん=はしかに感染 列車で移動しスーパーも利用 不特定の人と接触している可能性 麻しんウイルスは非常に感染力が強いとして松本市が注意を呼びかけ 長野（ＳＢＣ信越放送） - Yahoo!ニュース",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-15T09:29:14+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EUllNWEk3eHJwSXRNWXdDTEE3Q1RGTFAxeEV1S05OOFdXd2xGemIzNE02Yk5ySHNSWFhYUmJlUjgwa2ZXYXpEMnNOT245bndvZUNVNkVDUFFVU1NmZURPalZoRVFUUzRzMXc0NU1OWVluM1pyUVVaVlVfdEpfWk0?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Yahoo!ニュース"
     },
     {
       "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNTkzNTk=",
@@ -289,8 +289,8 @@
         }
       ],
       "prefectures": [
-        "東京都",
-        "神奈川県"
+        "神奈川県",
+        "東京都"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -313,6 +313,44 @@
       ],
       "dataSource": "Google News",
       "sourceName": "埼玉県"
+    },
+    {
+      "articleId": "gnews_98ec1dc6f369f1bf",
+      "headline": "川崎市風しん対策事業 - 川崎市",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3RE5jVDlreExqMzVKR3FBOURRZUhDcTYzMElCVFhxcV9uQ0oyYUJsQjd1MllYb2t3Vl9GNl9ZbXhrTXNCc1dtTEZJTVRfQl9GV0plRlgwQUMwOE11RHhVSGdhdw?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "神奈川県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "川崎市"
+    },
+    {
+      "articleId": "gnews_375f9da8db4b4886",
+      "headline": "麻しん（はしか）について - 神奈川県",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-01T03:48:13+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZlpWUU8zLXQta2NjODlHZTdrS0FkcVZVZ1hmMzA4SXNodHJ2anhvZllMUzVJZUo5Y0NxNzhGSEVOOXlyNVY5RHIyN1RHSVNlZC0yVVNsaER5RG4wQkFWRGlRWVdfU29CUWpNQlgwMmtlNVNQXzZEcUQyVGQzUndLOElTYXg0UEROaGMwLVJvb3gxaDBQaHZKRTE3LUNBbW93enlicQ?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "神奈川県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "神奈川県"
     },
     {
       "articleId": "gnews_58f16c7250216d53",
@@ -341,6 +379,25 @@
       "summaryOriginal": "",
       "publishedTimestamp": "2026-11-27T08:00:00+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FSmpwY09zem5WRXR5SVhZT1B5Q1BlNEZ0MlhDdV9SQ21FQk1scEd5N0xnZ2t6RUpUQUZjLUlxOWpqeGFkUWluMzdYU0ktUElmSTZBcGNheEV0LXhHV196X1ZlOUt3TnIycTcxbi04R1ZDQnluUXJkRWttVQ?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "大分県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "大分県ホームページ"
+    },
+    {
+      "articleId": "gnews_c146fda1b86f4d4f",
+      "headline": "風しんに気をつけましょう！！ - 大分県ホームページ",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-27T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHVkJsSnRjQlJkcEQ0M0N3bWhwU1BwRWNReE45cWV3eDR5dmNUUmFHYnJGelFBV0dsaUhqVDFBTW02d1BpNHVpdE9sWThaS3gwdUJnLUROUkRRSDVHUzluRw?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
@@ -417,13 +474,13 @@
       "sourceName": "札幌市"
     },
     {
-      "articleId": "gnews_b8d645cac2a48a0e",
-      "headline": "麻疹（はしか）は予防接種によってかからないようにすべき病気（紙谷聡） - エキスパート - Yahoo!ニュース",
+      "articleId": "gnews_87d129e9aa97fc9f",
+      "headline": "米ペンシルベニア州、麻疹関連死6人に 感染者1500人に迫る（ロイター） - Yahoo!ニュース",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-11-22T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzhvQ21ETjRoUldJV1ZUU0NLSklaOFNDVm5Cb0tQZmd0NElCYi1kMnZMZTEtWU91R0VldmVRMUdPektiak1tMklXUTZ5Wk5nbi1BT05CZlp3YmpKVUhXaEJMSHR1Tk82NFN2NTE2Vm5Fbm9pdXBwWW95NTZjYWI0Rld4b3VrUE5E?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00NlQxc3pyY3dJcU9pTG5nTHBQdlFrMERnb3h4YTdtTFhoRm9tTjllbU1LUFlncGlyZGpBRkdwdjlhZzF4OUNPVjJudGh6N28ySS1pbGk5a0V0MXR3UVNYUHA0WlVKZ0dNOVJXTXhBeUdEUmVPZVN5d0REeVlxbEk?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
@@ -436,13 +493,13 @@
       "sourceName": "Yahoo!ニュース"
     },
     {
-      "articleId": "gnews_87d129e9aa97fc9f",
-      "headline": "米ペンシルベニア州、麻疹関連死6人に 感染者1500人に迫る（ロイター） - Yahoo!ニュース",
+      "articleId": "gnews_b8d645cac2a48a0e",
+      "headline": "麻疹（はしか）は予防接種によってかからないようにすべき病気（紙谷聡） - エキスパート - Yahoo!ニュース",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-11-22T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00NlQxc3pyY3dJcU9pTG5nTHBQdlFrMERnb3h4YTdtTFhoRm9tTjllbU1LUFlncGlyZGpBRkdwdjlhZzF4OUNPVjJudGh6N28ySS1pbGk5a0V0MXR3UVNYUHA0WlVKZ0dNOVJXTXhBeUdEUmVPZVN5d0REeVlxbEk?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzhvQ21ETjRoUldJV1ZUU0NLSklaOFNDVm5Cb0tQZmd0NElCYi1kMnZMZTEtWU91R0VldmVRMUdPektiak1tMklXUTZ5Wk5nbi1BT05CZlp3YmpKVUhXaEJMSHR1Tk82NFN2NTE2Vm5Fbm9pdXBwWW95NTZjYWI0Rld4b3VrUE5E?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
@@ -510,25 +567,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "WAM NET"
-    },
-    {
-      "articleId": "gnews_8cba41c4c3c2bfb3",
-      "headline": "麻疹撲滅国としての地位を失ってしまった。これからどうすればいいだろうか？ - Public Health Insider",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-17T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcE5GT0hEZjNiMGhQM1RHeWdfeU5jS1RXX1NHWEN5bEo4ZFNxT3J4eGF3Y2t6bzVyOFk2Y0hrRVFsTXZ6dlcteUFsNldnQXVXX01VeDUzU3pjYjlhUVNvSGU2aW5wRHoxbF83aWt5bHJDbXF0UV84YlpDa1VaUmhLNG9ldXZhYnk2TDAzb1F1cndXd0NRWjdV0gGcAUFVX3lxTE40WFFicHlUSnNyTkU1QkNkMEdySFRZbFEzNERaVzRGSjNoUkFtQkxuWXZmMDQ2dWstRkxwSWZwTktXRDJmMEh4clNLT2Zab0NnUkR3TE1yN0VWWHh0Mzg0WVJsOVFXU2laX3dMMkJGaXVfa08xY21URlFEMUJzUnBneUw3blhjOTMtRkRxaHJQWGhuYmNzOGxfajhrNA?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Public Health Insider"
     }
   ]
 }
