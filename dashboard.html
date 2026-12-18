@@ -2452,6 +2452,16 @@ const ALL_DATA = [
     "_generated_hash": "01fe939e0f762142326dcaaa848874882089aaa6d3eaf7b4332806f6a7122fea"
   },
   {
+    "ファイル名": "261217_新潟市.pdf",
+    "発出日": "2026-12-17",
+    "発出機関": "新潟市",
+    "概要": "新潟市にて麻しんに関するプレスリリースが発出。",
+    "元情報のURL": "https://www.city.niigata.lg.jp/iryo/kenko/yobou_kansen/kansen/masinnzyouhou/measles.files/houdou.pdf",
+    "渡航歴": "不明",
+    "渡航歴詳細": "",
+    "_generated_hash": "089e3fc3450dfe50e9500a53a629a31ab00b3644e5c290e70fdaa3c33c1d28dc"
+  },
+  {
     "ファイル名": "261217_新潟県.pdf",
     "発出日": "2026-12-17",
     "発出機関": "新潟県",
@@ -2466,7 +2476,7 @@ const ALL_DATA = [
 const TODAY = new Date();
 // データ反映・巡回試行・全自治体巡回成功を区別。未記録の時刻は推測しない。
 const LAST_UPDATED = "2026-12-17 16:16 JST";
-const SYNC_STATUS = {"last_data_updated": "2026-12-18 06:11 JST", "last_attempted": "2026-12-18 06:11 JST", "status": "partial", "scope": "all", "full_success_recorded": true};
+const SYNC_STATUS = {"last_data_updated": "2026-12-18 16:13 JST", "last_attempted": "2026-12-18 16:13 JST", "status": "partial", "scope": "all", "full_success_recorded": true};
 const lastSuccessLabel = SYNC_STATUS.full_success_recorded ? '全自治体巡回成功' : '巡回成功（対象未記録）';
 document.getElementById('sub-date').textContent = `データ反映：${SYNC_STATUS.last_data_updated || '記録開始前'} / ${lastSuccessLabel}：${LAST_UPDATED || '未記録'}`;
 const syncStatusEl = document.getElementById('sync-status');
