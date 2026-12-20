@@ -1,20 +1,22 @@
 {
-  "generated_at": "2026-12-19T21:02:45.702622+00:00",
+  "generated_at": "2026-12-20T09:03:02.128171+00:00",
   "date_range": {
-    "start": "2026-11-19",
-    "end": "2026-12-19"
+    "start": "2026-11-20",
+    "end": "2026-12-20"
   },
-  "total_articles": 41,
+  "total_articles": 44,
   "prefecture_summary": {
-    "全国（都道府県不明）": 17,
-    "長野県": 9,
-    "山梨県": 1,
-    "新潟県": 6,
+    "全国（都道府県不明）": 14,
+    "長野県": 11,
+    "山梨県": 2,
+    "愛知県": 1,
+    "京都府": 2,
+    "新潟県": 8,
     "埼玉県": 1,
     "東京都": 1,
     "神奈川県": 3,
     "大分県": 2,
-    "北海道": 2
+    "北海道": 3
   },
   "articles": [
     {
@@ -56,6 +58,25 @@
       "sourceName": "Yahoo!ニュース"
     },
     {
+      "articleId": "gnews_580f19be82ab7a99",
+      "headline": "男性3人が麻しん（はしか）に感染 いずれも20代 不特定多数と接触した可能性 長野県などが注意呼びかける 現在は同じ施設を利用しても感染の恐れ無し - NBS 長野放送",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T09:51:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4OVZiM0FKdHdzRmdiQXJXdlBRMF9xMDFDZGhPZnlJQ29kYUp5dlBjMzVMSkVSRDNvQWdieHZrNXNQSzk1ZUl4ZG9UZFRmVER5TTNteGNrQWQyd2czd2c?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "NBS 長野放送"
+    },
+    {
       "articleId": "gnews_725a0ee182d7f6b0",
       "headline": "20代男性3人「はしか」感染 海外からの帰国後に発症 不特定多数と接触の可能性【長野】（abn長野朝日放送） - Yahoo!ニュース",
       "headlineTranslated": "",
@@ -73,6 +94,36 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Yahoo!ニュース"
+    },
+    {
+      "articleId": "aHR0cHM6Ly9uZXdzLm50di5jby5qcC9uL3licy9jYXRlZ29yeS9zb2NpZXR5L3lzOGIwMzViMWFmNDAzNGVlNWIwNTYzZTM1YWNjNTA5ZWM=",
+      "headline": "はしか感染者が北杜市の2施設利用 今月12日午後 同時間帯の利用者は注意を 山梨（2026年12月19日掲載）｜YBS NEWS NNN",
+      "headlineTranslated": "Measles Case Visits Two Facilities in Hokuto City on the Afternoon of the 12th; Visitors During the Same Time Period Urged to Take Precautions — Yamanashi (Published December 19, 2026) | YBS NEWS NNN",
+      "summary": "A person infected with measles outside Yamanashi Prefecture visited two facilities in Hokuto City while potentially infectious on December 12, 2026. The patient was at Books & Cafe inside Risonare Yatsugatake in Kobuchisawa-cho from 3:00 to 3:30 p.m., and at Kobuchizawa Izutsuya from 5:00 to 6:00 p.m. Yamanashi Prefecture advises anyone who visited either facility during those hours and develops fever or a rash to contact a medical institution, stating that they may have measles, before seeking care. The prefecture says visiting the facilities now poses no risk of infection. Measles spreads through the air and can cause cough, high fever, red eyes, and a widespread red rash appearing three to four days after onset. No specific treatment is available, and complications can be fatal.",
+      "summaryOriginal": "A person infected with measles outside Yamanashi Prefecture visited two facilities in Hokuto City while potentially infectious on December 12, 2026. The patient was at Books & Cafe inside Risonare Yatsugatake in Kobuchisawa-cho from 3:00 to 3:30 p.m., and at Kobuchizawa Izutsuya from 5:00 to 6:00 p.m. Yamanashi Prefecture advises anyone who visited either facility during those hours and develops fever or a rash to contact a medical institution, stating that they may have measles, before seeking care. The prefecture says visiting the facilities now poses no risk of infection. Measles spreads through the air and can cause cough, high fever, red eyes, and a widespread red rash appearing three to four days after onset. No specific treatment is available, and complications can be fatal.",
+      "publishedTimestamp": "2026-12-19T07:55:00+00:00",
+      "sourceUrl": "https://news.ntv.co.jp/n/ybs/category/society/ys8b035b1af4034ee5b0563e35acc509ec",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [
+        {
+          "name": "Yamanashi",
+          "lat": 35.61667,
+          "lon": 138.6
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
+      ],
+      "prefectures": [
+        "山梨県"
+      ],
+      "dataSource": "BlueDot",
+      "sourceName": ""
     },
     {
       "articleId": "gnews_80bfffa6561b7974",
@@ -113,23 +164,66 @@
       "sourceName": "Yahoo!ニュース"
     },
     {
-      "articleId": "gnews_96de1e7a40676621",
-      "headline": "新たに3人が麻しん＝はしかに感染 いずれも海外への渡航歴がある20代男性 公共交通機関など利用 不特定多数の人との接触の可能性も 長野県などが注意呼びかけ 12月だけで4人目の感染確認 - TBS NEWS DIG",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
+      "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNjk2Mjc=",
+      "headline": "新たに3人が麻しん＝はしかに感染　いずれも海外への渡航歴がある20代男性　公共交通機関など利用　不特定多数の人との接触の可能性も　長野県などが注意呼びかけ　12月だけで4人目の感染確認",
+      "headlineTranslated": "Three More Measles Cases Confirmed; All Three Are Men in Their 20s With Overseas Travel Histories; They Used Public Transportation and May Have Come Into Contact With Many People; Nagano Prefecture and Others Urge Caution as the Fourth Case Is Confirmed in December Alone",
+      "summary": "Nagano Prefecture confirmed three additional measles cases in men in their 20s, bringing December’s total to four. All three developed fever and sore throat between December 12 and 14 after returning from overseas; medical institutions confirmed their infections by December 18. The men had used public transportation and visited facilities in Nagano Prefecture, prompting prefectural and Matsumoto City authorities to urge caution because they may have encountered many people. One traveled by train from Nagoya to Shiojiri and then to Murai on December 12, and visited a supermarket in Matsumoto on December 13. Another briefly used the Obuse parking area on the Joshin-Etsu Expressway and visited a pharmacy and a transport-company office in Shiojiri on December 14. The third spent about 30 minutes at a Shiojiri supermarket on December 13.",
+      "summaryOriginal": "Nagano Prefecture confirmed three additional measles cases in men in their 20s, bringing December’s total to four. All three developed fever and sore throat between December 12 and 14 after returning from overseas; medical institutions confirmed their infections by December 18. The men had used public transportation and visited facilities in Nagano Prefecture, prompting prefectural and Matsumoto City authorities to urge caution because they may have encountered many people. One traveled by train from Nagoya to Shiojiri and then to Murai on December 12, and visited a supermarket in Matsumoto on December 13. Another briefly used the Obuse parking area on the Joshin-Etsu Expressway and visited a pharmacy and a transport-company office in Shiojiri on December 14. The third spent about 30 minutes at a Shiojiri supermarket on December 13.",
       "publishedTimestamp": "2026-12-19T07:21:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04TmtSdWJxVUliVmNNNE1jXzFRTnh3TWh0ZlFQeVYzTVpZMGNQMVZ3ZUxXZ0phZG03NUkyYmlOci04VWFGbXRHbHgyU09MNlBtNmpFOXg0Z0NMQQ?oc=5",
+      "sourceUrl": "https://newsdig.tbs.co.jp/articles/-/3169627",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
       ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
+      "locations": [
+        {
+          "name": "Shiojiri",
+          "lat": 36.1,
+          "lon": 137.96667
+        },
+        {
+          "name": "Matsumoto",
+          "lat": 36.23333,
+          "lon": 137.96667
+        },
+        {
+          "name": "Ōbuse",
+          "lat": 35.2,
+          "lon": 135.78333
+        },
+        {
+          "name": "Nagano-ken",
+          "lat": 36.13464,
+          "lon": 138.04077
+        },
+        {
+          "name": "Kyoto Prefecture",
+          "lat": 35.25,
+          "lon": 135.43333
+        },
+        {
+          "name": "Nagoya",
+          "lat": 35.18147,
+          "lon": 136.90641
+        },
+        {
+          "name": "Aichi-ken",
+          "lat": 35.18017,
+          "lon": 136.90656
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
       ],
-      "dataSource": "Google News",
-      "sourceName": "TBS NEWS DIG"
+      "prefectures": [
+        "長野県",
+        "愛知県",
+        "京都府"
+      ],
+      "dataSource": "BlueDot",
+      "sourceName": ""
     },
     {
       "articleId": "gnews_4a58417cfba4d9d9",
@@ -151,42 +245,50 @@
       "sourceName": "TBS NEWS DIG"
     },
     {
-      "articleId": "gnews_9f5fd94028577e97",
-      "headline": "グリフィン氏：米国の麻疹感染者1万人近く、死者20人に迫る 連邦保健当局の指導部は沈黙 - BigGo ファイナンス",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T06:08:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4eEpwdlNyV1VaZ3RNN3V5SXpFanNYRU5CcE9YM3VQX2NjbERSYWpmeWdxMEZSMkVyd0Z2by1BaDRNVHpLUGJUT24yZV9Ob3A3d2lWaGhFdU45dw?oc=5",
+      "articleId": "aHR0cHM6Ly9uZXdzLm50di5jby5qcC9uL3RzYi9jYXRlZ29yeS9zb2NpZXR5L3RzNjA1MDBmM2M1Y2Y1NDEzZjkxMzIwYjMxMDhjN2NjMjY=",
+      "headline": "２０代男性がはしか感染　不特定多数の人と接触した可能性あり　症状がある場合は医療機関受診を（2026年12月19日掲載）｜テレビ信州NEWS NNN",
+      "headlineTranslated": "Man in His 20s Contracts Measles; May Have Come into Contact with an Unspecified Number of People; Seek Medical Care if Symptoms Develop (Published December 19, 2026) | TV Shinshu NEWS NNN",
+      "summary": "On December 19, the prefectural government reported measles in two men in their 20s who live in the prefecture; both had returned from overseas. One developed fever and a sore throat on December 14. The other developed fever and a rash on December 12. Possible public exposures included the Obuse Parking Area on the outbound Joshinetsu Expressway on December 13, and a pharmacy and parcel-delivery office in Shiojiri City on December 14; the second man visited a Shiojiri supermarket on December 13. The authorities warned that each man may have encountered an unspecified number of people and urged anyone present at the same time to seek medical care if symptoms such as cough develop. They said measles virus survives in the air for no more than two hours and that visiting these facilities now poses no concern.",
+      "summaryOriginal": "On December 19, the prefectural government reported measles in two men in their 20s who live in the prefecture; both had returned from overseas. One developed fever and a sore throat on December 14. The other developed fever and a rash on December 12. Possible public exposures included the Obuse Parking Area on the outbound Joshinetsu Expressway on December 13, and a pharmacy and parcel-delivery office in Shiojiri City on December 14; the second man visited a Shiojiri supermarket on December 13. The authorities warned that each man may have encountered an unspecified number of people and urged anyone present at the same time to seek medical care if symptoms such as cough develop. They said measles virus survives in the air for no more than two hours and that visiting these facilities now poses no concern.",
+      "publishedTimestamp": "2026-12-19T06:11:01+00:00",
+      "sourceUrl": "https://news.ntv.co.jp/n/tsb/category/society/ts60500f3c5cf5413f91320b3108c7cc26",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "Nagano-ken",
+          "lat": 36.13464,
+          "lon": 138.04077
+        },
+        {
+          "name": "Shiojiri",
+          "lat": 36.1,
+          "lon": 137.96667
+        },
+        {
+          "name": "Kyoto Prefecture",
+          "lat": 35.25,
+          "lon": 135.43333
+        },
+        {
+          "name": "Ōbuse",
+          "lat": 35.2,
+          "lon": 135.78333
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
+      ],
       "prefectures": [
-        "全国（都道府県不明）"
+        "長野県",
+        "京都府"
       ],
-      "dataSource": "Google News",
-      "sourceName": "BigGo ファイナンス"
-    },
-    {
-      "articleId": "gnews_d5393a36efaec892",
-      "headline": "TWiV 1384：ダニエル・グリフィン医師による臨床アップデート｜This Week in Virology - BigGo ファイナンス",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T05:02:30+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ScUFFUVlfc3QwNmFIcUk0eUczLVZOZ2JseDU5Sk1EN09HM0VCZ2NGWEFLeEJSWUk5eXB4bnBiUmhwOWVEUnRvQldibG15djEzeExQU2FXZXBuSXZZaHc?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "BigGo ファイナンス"
+      "dataSource": "BlueDot",
+      "sourceName": ""
     },
     {
       "articleId": "gnews_a6c5808f61778d77",
@@ -206,6 +308,65 @@
       ],
       "dataSource": "Google News",
       "sourceName": "FNNプライムオンライン"
+    },
+    {
+      "articleId": "aHR0cHM6Ly9uYW5kZW1vbmFpLnB3LzIwMjYvMTIvMTgvJUUzJTgwJTkwJUU2JTk2JUIwJUU2JUJEJTlGLSVFMyU4MSVBRiVFMyU4MSU5NyVFMyU4MSU4QiVFMyU4MCU5MSVFMyU4MiVCOSVFMyU4MyVCQyVFMyU4MyU5MSVFMyU4MyVCQyVFMyU4MiU4NCVFOSVBMyVCMiVFOSVBMyU5RiVFNSVCQSU5NyVFMyU4MSVBQSVFMyU4MSU=",
+      "headline": "【新潟 はしか】スーパーや飲食店などを利用、県が施設名と時間帯を公表　どこなのか？",
+      "headlineTranslated": "【Measles in Niigata】 Prefecture releases names of supermarkets, restaurants and other venues visited, along with time periods—where are they?",
+      "summary": "On December 17, 2026, Niigata Prefecture and Niigata City reported that a measles patient identified in another prefecture visited eight venues in Murakami, Shibata, and Niigata cities while potentially infectious, on December 12–13. Venues included restaurants, supermarkets, a home-improvement store, and a fish market; one Murakami site was not named. Exposure windows ran from 1:30 p.m. December 12 through 2:30 p.m. December 13; airborne transmission may remain possible for about two hours after the patient leaves. People present should monitor for symptoms through around January 2–3 (incubation can reach 21 days). Early signs include fever, cough, runny nose, and red eyes, followed by high fever and rash. Anyone symptomatic should stay home, call a medical facility before visiting, wear a mask, and avoid public transport. Niigata reported 10 cases in 2026 by December 17; Japan reported 582 by December 9, versus 265 in all of 2025.",
+      "summaryOriginal": "On December 17, 2026, Niigata Prefecture and Niigata City reported that a measles patient identified in another prefecture visited eight venues in Murakami, Shibata, and Niigata cities while potentially infectious, on December 12–13. Venues included restaurants, supermarkets, a home-improvement store, and a fish market; one Murakami site was not named. Exposure windows ran from 1:30 p.m. December 12 through 2:30 p.m. December 13; airborne transmission may remain possible for about two hours after the patient leaves. People present should monitor for symptoms through around January 2–3 (incubation can reach 21 days). Early signs include fever, cough, runny nose, and red eyes, followed by high fever and rash. Anyone symptomatic should stay home, call a medical facility before visiting, wear a mask, and avoid public transport. Niigata reported 10 cases in 2026 by December 17; Japan reported 582 by December 9, versus 265 in all of 2025.",
+      "publishedTimestamp": "2026-12-18T09:32:47+00:00",
+      "sourceUrl": "https://nandemonai.pw/2026/12/18/%E3%80%90%E6%96%B0%E6%BD%9F-%E3%81%AF%E3%81%97%E3%81%8B%E3%80%91%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%84%E9%A3%B2%E9%A3%9F%E5%BA%97%E3%81%AA%E3%81%A9%E3%82%92%E5%88%A9%E7%94%A8%E3%80%81%E7%9C%8C/",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [
+        {
+          "name": "Niigata Shi",
+          "lat": 37.82738,
+          "lon": 139.03303
+        },
+        {
+          "name": "Niigata-ken",
+          "lat": 37.52343,
+          "lon": 138.91748
+        },
+        {
+          "name": "Shibata",
+          "lat": 37.95,
+          "lon": 139.33333
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
+      ],
+      "prefectures": [
+        "新潟県"
+      ],
+      "dataSource": "BlueDot",
+      "sourceName": ""
+    },
+    {
+      "articleId": "gnews_992fc6b8fcf15775",
+      "headline": "キング郡の乳児に麻疹の症例が発生、シアトルのマドロナ地区とソド地区で感染の可能性あり - Public Health Insider",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-18T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEV6WWo1TGJpOGo1OEZMNDRETE9KMGNNTS1oQ1JKbFFzWDlQNXM0OEFVRlhGc3hSODJDb2Rzc1hJZjVQenBzeUtjWUZzTkF6ZHc4VC1lZmJ1R0NHLXlRUkpwTWxETkRIZlk3amM2V1B0TUVjc0JUdDRvYTBnVHVBem9tTlBBTVNrS0hRM2lsSGQzVDRiTnd5STNxeU9vbnRDV0hPdWptVkhFazVWa0dYODZaQkdOM0pvb28ySWllekp0LW1wdldIQkYwMFBrQ3l2LXRacFgxaXpSRmdpQlHSAeMBQVVfeXFMUFJpZkJlZWVHQjhTaXJYV2lxMlpBbFdNY09ycm1fWHZ3V1FFNXlDem12T2ZBSGw5TFZxZk9wazBSTWdUV01HeWRaUlBVa1hXQ1MwRHpIQXRSX3JCTVpTV0pnNC1fODZHeG44QVd1Wjl4LXBoVnNIc2NlOTAzdWE4ei1CQkVUTUcwVVhINXFIdVBoekE2WHBLLUFHQmlZazhneW5HMjU4U0cwenNraFpLVjFFaURPVW41bWE3UGZ4MGpfMW5lQ1RNNWpmUkNnQzVzbGZmOG1JaGMzOUd6NGo3QTFpakU?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Public Health Insider"
     },
     {
       "articleId": "gnews_fe67b0886b65f5dc",
@@ -265,6 +426,46 @@
       "sourceName": "Yahoo!ニュース"
     },
     {
+      "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNjU4Njg=",
+      "headline": "はしか患者が新潟県内の飲食店やスーパーなど8施設を利用　同じ時間帯の利用者に注意呼び掛け",
+      "headlineTranslated": "Measles patient visited eight locations in Niigata Prefecture, including restaurants and supermarkets; people who were there at the same times urged to take precautions",
+      "summary": "A measles patient from outside Niigata Prefecture visited eight locations in Murakami, Shibata, and Niigata cities while potentially infectious on December 12–13, 2026. The sites included restaurants, supermarkets, a home-improvement store, a seafood center, and one undisclosed facility. Measles virus may remain airborne for up to about two hours, so exposure was possible until roughly two hours after the patient left each site; visits now pose no infection risk. Anyone who was there at the same time and develops fever, rash, or other suspected measles symptoms within three weeks of exposure—through January 2 or 3—should avoid going out, call a medical provider before visiting, follow instructions, and avoid public transportation. Niigata had recorded 10 cases by December 6, while Japan reported 582 by November 29. The prefecture had reported no cases from 2022 through 2025.",
+      "summaryOriginal": "A measles patient from outside Niigata Prefecture visited eight locations in Murakami, Shibata, and Niigata cities while potentially infectious on December 12–13, 2026. The sites included restaurants, supermarkets, a home-improvement store, a seafood center, and one undisclosed facility. Measles virus may remain airborne for up to about two hours, so exposure was possible until roughly two hours after the patient left each site; visits now pose no infection risk. Anyone who was there at the same time and develops fever, rash, or other suspected measles symptoms within three weeks of exposure—through January 2 or 3—should avoid going out, call a medical provider before visiting, follow instructions, and avoid public transportation. Niigata had recorded 10 cases by December 6, while Japan reported 582 by November 29. The prefecture had reported no cases from 2022 through 2025.",
+      "publishedTimestamp": "2026-12-18T01:01:00+00:00",
+      "sourceUrl": "https://newsdig.tbs.co.jp/articles/-/3165868",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [
+        {
+          "name": "Niigata-ken",
+          "lat": 37.52343,
+          "lon": 138.91748
+        },
+        {
+          "name": "Niigata",
+          "lat": 37.88637,
+          "lon": 139.00589
+        },
+        {
+          "name": "Shibata",
+          "lat": 37.95,
+          "lon": 139.33333
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
+      ],
+      "prefectures": [
+        "新潟県"
+      ],
+      "dataSource": "BlueDot",
+      "sourceName": ""
+    },
+    {
       "articleId": "aHR0cDovL3d3dy5leGNpdGUuY28uanAvbmV3cy9hcnRpY2xlL0FsbGFib3V0XzUyMzMzMi8=",
       "headline": "最大73％の免疫記憶が失われる......アメリカで急増中のはしか（麻しん）を、現代でも医療者が恐れるワケ",
       "headlineTranslated": "Up to 73% of immune memory can be lost… Why medical professionals still fear measles, now surging in the United States, even today.",
@@ -294,6 +495,25 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
+    },
+    {
+      "articleId": "gnews_688837ce5653526a",
+      "headline": "最大73％の免疫記憶が失われる……アメリカで急増中のはしか（麻しん）を、現代でも医療者が恐れるワケ（All About） - Yahoo!ニュース",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-17T11:45:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SRU9KWlBjZEZHQTVqWUVmdDAxSGhDXzNLanJyZHB0TGtmMlhueXpfN0gxRjNzbVBvaFVDbzdyYWp3RXU4ZHl2RTJ2ZmtQT1g5Si02Q0tsbWV6ZXFHSnR0Y0N0SlhZSnBPTWMxR3hTd1hVQ1VJX1RvMU1HU3RqYUE?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Yahoo!ニュース"
     },
     {
       "articleId": "aHR0cHM6Ly93d3cubmlpZ2F0YS1uaXBwby5jby5qcC9hcnRpY2xlcy8tLzk2MzY4MQ==",
@@ -372,25 +592,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "にいがた経済新聞"
-    },
-    {
-      "articleId": "gnews_5d5ec12cabddea33",
-      "headline": "最大73％の免疫記憶が失われる……アメリカで急増中のはしか（麻しん）を、現代でも医療者が恐れるワケ - All About（オールアバウト）",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T07:25:16+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NX0tMdzF6WjVaSWU1WDlLQTUtVWZxWnVEcEcyRnZFOS1PZEJhczZoaFZQQ3dNcjdBSDNUVXk3Q2lTcDdlUFZocWRyYUw?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "All About（オールアバウト）"
     },
     {
       "articleId": "gnews_6116279325948e5e",
@@ -611,7 +812,7 @@
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-12T07:08:45+00:00",
+      "publishedTimestamp": "2026-12-11T08:00:00+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHRmFXWjVLQ2tuM3E5ekd5MjBlLXE3N0VPdnpwUmJZeXVVaFhJLUxhbjRFaEdrdi1xUHprUllabGhMZFhac2xXWHpLaGtZNm1aWjlLZXVidzAySFNTTjN0c2ZpVERwZlN5VUVN?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
@@ -730,8 +931,8 @@
       "sourceName": "ニッセイ基礎研究所"
     },
     {
-      "articleId": "gnews_bf41f5929ae63227",
-      "headline": "大型連休中の感染症対策にご協力ください - 大分県ホームページ",
+      "articleId": "gnews_39f2e91149a00a13",
+      "headline": "大型連休中の感染症対策にご協力ください - 大分県ホームページ トップページ",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
@@ -746,7 +947,7 @@
         "大分県"
       ],
       "dataSource": "Google News",
-      "sourceName": "大分県ホームページ"
+      "sourceName": "大分県ホームページ トップページ"
     },
     {
       "articleId": "gnews_c146fda1b86f4d4f",
@@ -832,6 +1033,25 @@
       "sourceName": "札幌市"
     },
     {
+      "articleId": "gnews_cef0737c0751681d",
+      "headline": "【医療従事者の皆様へ】麻しん発生報告数の増加に伴う注意喚起について（協力依頼） - 札幌市",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-11-24T02:21:45+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4ZmY3QVJnTHNzUThhdExNdmFmVXVHa0VKS2pOZHotR1Qxb1UtcHFwZGQ4ZDhiU1lqYnQxbmFsalZsYi1rYVhGWFRzdm9pdFRVdl8xZl9ZNA?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "北海道"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "札幌市"
+    },
+    {
       "articleId": "gnews_35dda9cf5e092d43",
       "headline": "乾燥弱毒生麻しん風しん混合ワクチンの今後の供給見通し等について - 札幌市",
       "headlineTranslated": "",
@@ -851,25 +1071,6 @@
       "sourceName": "札幌市"
     },
     {
-      "articleId": "gnews_b8d645cac2a48a0e",
-      "headline": "麻疹（はしか）は予防接種によってかからないようにすべき病気（紙谷聡） - エキスパート - Yahoo!ニュース",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-22T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzhvQ21ETjRoUldJV1ZUU0NLSklaOFNDVm5Cb0tQZmd0NElCYi1kMnZMZTEtWU91R0VldmVRMUdPektiak1tMklXUTZ5Wk5nbi1BT05CZlp3YmpKVUhXaEJMSHR1Tk82NFN2NTE2Vm5Fbm9pdXBwWW95NTZjYWI0Rld4b3VrUE5E?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Yahoo!ニュース"
-    },
-    {
       "articleId": "gnews_8e8cb8037bab5099",
       "headline": "Fees planned for off-season Mt. Fuji rescues - NHKニュース",
       "headlineTranslated": "",
@@ -887,25 +1088,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "NHKニュース"
-    },
-    {
-      "articleId": "gnews_73eba157de64ff64",
-      "headline": "アメリカの「はしか排除国」認定、26年ぶり取り消し　2年連続の記録的症例数を受け - BBC",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-20T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZbXZrdW5DcDdCb2tqWGVZeDhrNUdHcEVoWjBXWlFkNjA1RFNKREc3bTJQU095OVJDWk5SNU1kc2RVWFM1WDI2OUJQQTY3SDNvWFZ3SDZNYWtaZjFUaS05ZdIBZkFVX3lxTE9VU3FJemdaNlpRbC03T0NkYTF0RzlKWTF6Q0JuMlhRaW41OWhnZWFoV2xHancxZ1M3RmtiZzRVckJyTUV4TUJrTGV5NWRELWFxcXV2RjJITkFZcTlCZG1ZU1JQWGFTQQ?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "BBC"
     }
   ]
 }
