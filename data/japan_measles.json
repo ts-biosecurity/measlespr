@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T21:02:30.657584+00:00",
+  "generated_at": "2026-12-22T09:03:36.468259+00:00",
   "date_range": {
-    "start": "2026-11-21",
-    "end": "2026-12-21"
+    "start": "2026-11-22",
+    "end": "2026-12-22"
   },
-  "total_articles": 45,
+  "total_articles": 47,
   "prefecture_summary": {
-    "全国（都道府県不明）": 13,
+    "全国（都道府県不明）": 15,
     "新潟県": 10,
     "長野県": 11,
     "山梨県": 2,
-    "京都府": 2,
     "愛知県": 1,
+    "京都府": 2,
     "東京都": 2,
     "埼玉県": 1,
     "神奈川県": 3,
@@ -88,6 +88,25 @@
       "sourceName": ""
     },
     {
+      "articleId": "gnews_5b3a20224c1453ed",
+      "headline": "男性3人が麻しん（はしか）に感染　いずれも20代　不特定多数と接触した可能性　長野県などが注意呼びかける　現在は同じ施設を利用しても感染の恐れ無し - ｄメニューニュース",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T10:02:56+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90ZGQ4RFg2dGxhbExacDVyX3pSNVItY0kxWmxGNXBsNWVGRXU5eTRrdDQteC1ab1FrNVRuU3Z4QTVJcmR6M3VhSzJuUWNOQldNWExSajFkaFl3QnlFSmVnSjM2X3AxTVpqdkxwM9IBckFVX3lxTE1KOHhnZjJCN1VCSTNpdkh4ZXg3ampuaWVSQ0NSeVdvVExXeHpMRWFUaEU1aDZBSEdObVoyRG9yc3d1YUMzaXR2N0RKUlVuZWFEY1B5TDhXaW1vZ2hxZUwyZVp1bVp0UmI1d0N6MTMyMFdodw?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "ｄメニューニュース"
+    },
+    {
       "articleId": "gnews_28591ddc2f674f0d",
       "headline": "男性3人が麻しん（はしか）に感染 いずれも20代 不特定多数と接触した可能性 長野県などが注意呼びかける 現在は同じ施設を利用しても感染の恐れ無し（NBS長野放送） - Yahoo!ニュース",
       "headlineTranslated": "",
@@ -105,25 +124,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Yahoo!ニュース"
-    },
-    {
-      "articleId": "gnews_31910e5d25ebfc50",
-      "headline": "男性3人が麻しん（はしか）に感染 いずれも20代 不特定多数と接触した可能性 長野県などが注意呼びかける 現在は同じ施設を利用しても感染の恐れ無し - FNNプライムオンライン",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T09:51:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85YTFTZFU1WXVSS0FIZ3dQVUJ5cTdCQzhOV2M3VEpmWldzell0ZlotZkI2NWtlX1ZHcHY0TnRacC1fRVlZekEyMm56c0VZUQ?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "FNNプライムオンライン"
     },
     {
       "articleId": "gnews_725a0ee182d7f6b0",
@@ -267,9 +267,9 @@
         }
       ],
       "prefectures": [
-        "京都府",
+        "愛知県",
         "長野県",
-        "愛知県"
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -333,8 +333,8 @@
         }
       ],
       "prefectures": [
-        "京都府",
-        "長野県"
+        "長野県",
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -397,6 +397,25 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
+    },
+    {
+      "articleId": "gnews_2deeac5d5f6abf9c",
+      "headline": "麻しん（はしか）抗体検査および予防接種を無料で受けられます（20歳以上59歳以下のかた） - 目黒区公式ウェブサイト",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-18T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ2EwdkMzZUNlbmVsTkF6S18xWHRqc0lxSWhfOXg3ckdXQTJWaWZDT1F4cTN6WDZMWTNXOTUzSE40NGdvbk5iejhTZ1RSakhGWnVYeTBsZV9NS0FWQVFvTDNsd0g3NjZGRi1VTzVFeEU5VUdudUtBbzhTNFdfTVRlTW9ZQXlpS0FYNXdSeHkyRFBrQXljWVNsNGFrc1dNUQ?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "目黒区公式ウェブサイト"
     },
     {
       "articleId": "gnews_992fc6b8fcf15775",
@@ -894,6 +913,25 @@
       "sourceName": ""
     },
     {
+      "articleId": "gnews_7b848bff92e1586a",
+      "headline": "Planes, trains and measles: Parents weigh early shots for holiday travel - Reuters",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-11T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHRmFXWjVLQ2tuM3E5ekd5MjBlLXE3N0VPdnpwUmJZeXVVaFhJLUxhbjRFaEdrdi1xUHprUllabGhMZFhac2xXWHpLaGtZNm1aWjlLZXVidzAySFNTTjN0c2ZpVERwZlN5VUVN?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Reuters"
+    },
+    {
       "articleId": "aHR0cHM6Ly93d3cua3lvZG8uY28uanAvcHIvMjAyNi0xMi0xMF80MDU1NTk0Lw==",
       "headline": "遺伝子増幅を必要としない、麻疹ウイルスの超高感度検出技術を開発",
       "headlineTranslated": "Develops ultra-high-sensitivity detection technology for measles virus that does not require gene amplification.",
@@ -1063,13 +1101,13 @@
       "sourceName": "WAM NET"
     },
     {
-      "articleId": "gnews_fb545ba26a5443df",
-      "headline": "乾燥弱毒生麻しん風しん混合ワクチン及び乾燥弱毒生麻しんワクチンの供給について - 札幌市",
+      "articleId": "gnews_fea3eaba4b895bdc",
+      "headline": "【医療従事者の皆様へ】麻しん - 札幌市",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-24T02:47:24+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XcnAwSHk1MVFEc0pOSEZzQ1pmV3ZsRS0zRFJGR1Ftc1JPcW13NTVhSUlVNFF4LTN5VGtlci1EdVJHbEJTbHlQSEpKWmVMSGp0aFV0U3FONA?oc=5",
+      "publishedTimestamp": "2026-11-24T02:23:18+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOaThQN3VrclBTMGtVSktxM2U2SUVsZFUyY3VDYnBiRkJCVTN0TGdzc2dYNnVtZXZNaGxsbmFXOEtZQW1yM2dwZTloQ0lUd3FtazJQbFA0Yw?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
