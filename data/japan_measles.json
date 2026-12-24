@@ -1,21 +1,20 @@
 {
-  "generated_at": "2026-12-23T21:02:47.316941+00:00",
+  "generated_at": "2026-12-24T09:03:22.025936+00:00",
   "date_range": {
-    "start": "2026-11-23",
-    "end": "2026-12-23"
+    "start": "2026-11-24",
+    "end": "2026-12-24"
   },
-  "total_articles": 43,
+  "total_articles": 40,
   "prefecture_summary": {
-    "全国（都道府県不明）": 16,
+    "全国（都道府県不明）": 14,
+    "長野県": 11,
     "新潟県": 9,
-    "長野県": 10,
     "山梨県": 2,
-    "京都府": 2,
     "愛知県": 1,
+    "京都府": 2,
     "東京都": 2,
     "埼玉県": 1,
-    "神奈川県": 2,
-    "北海道": 2
+    "神奈川県": 2
   },
   "articles": [
     {
@@ -24,7 +23,7 @@
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T08:37:30+00:00",
+      "publishedTimestamp": "2026-12-23T08:44:06+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTGwwV2Y4TjgtbGI5UmJoTzJZNWtnSG9UZUVFd3ZvQzNVQmJfOXVxNGZsT2MxRW5IN2E1MngzaEpPckRQc2h4QTVqcjVPYVVzN0t3NHBYMTlOak9HSk4tZG54a2F5LW1CSy1V?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
@@ -38,23 +37,99 @@
       "sourceName": "Reuters"
     },
     {
-      "articleId": "gnews_6616d3238304fcce",
-      "headline": "米CDCが麻疹排除へ新計画 今年の感染確認は9,200件超 - www.razonysaber.com",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T07:09:54+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV1JCekFwRmxhbHFDWlZhZVBuaUI3RGxIUmdQVm9Qd3IzSVA2LVNiWjQ4cnZJamFTLVlVdlI1MzNDUXZFNFMyYlJMeVFtOWtjNXVMM0Q4TVRRY21kYXJDdTRTRUR3d094RTJJNHoxdjNpRzZDX2xLTHNSdDRmY3JFTXlFaTFtQk95cnZ4OFhqUm93MDJoZHZEY0dlZUNRdjA?oc=5",
+      "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNzg4OTY=",
+      "headline": "【はしか】長野県内で15日～23日までに5人の患者確認、県が注意呼びかけ【インフルエンザ】2週連続で減少、県は引き続き「警報」出して対策呼びかけ",
+      "headlineTranslated": "[Measles] Five cases confirmed in Nagano Prefecture between the 15th and 23rd; prefecture urges caution. [Influenza] Cases decline for second consecutive week; prefecture keeps its alert in place and urges preventive measures.",
+      "summary": "Nagano Prefecture confirmed five measles cases between December 15 and 23, 2026, and urged residents to remain cautious. Influenza reports fell for a second consecutive week: in the week through December 20, the prefecture recorded 29.92 patients per medical institution, down 15.18 from the previous week. Ueda had the highest rate at 53.2, and five of the prefecture’s 12 health-center jurisdictions remained above the influenza alert threshold. Although the overall rate had dipped slightly below that threshold, Nagano kept its influenza alert in place and continued urging preventive measures. The article provides no details on measles symptoms, infection sources, deaths, or laboratory confirmation. <|end|>",
+      "summaryOriginal": "Nagano Prefecture confirmed five measles cases between December 15 and 23, 2026, and urged residents to remain cautious. Influenza reports fell for a second consecutive week: in the week through December 20, the prefecture recorded 29.92 patients per medical institution, down 15.18 from the previous week. Ueda had the highest rate at 53.2, and five of the prefecture’s 12 health-center jurisdictions remained above the influenza alert threshold. Although the overall rate had dipped slightly below that threshold, Nagano kept its influenza alert in place and continued urging preventive measures. The article provides no details on measles symptoms, infection sources, deaths, or laboratory confirmation. <|end|>",
+      "publishedTimestamp": "2026-12-23T08:31:00+00:00",
+      "sourceUrl": "https://newsdig.tbs.co.jp/articles/-/3178896",
       "originalLanguage": "JAPANESE",
       "diseases": [
-        "Measles"
+        "Measles",
+        "Influenza"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "Nagano-ken",
+          "lat": 36.13464,
+          "lon": 138.04077
+        },
+        {
+          "name": "Ueda",
+          "lat": 36.40265,
+          "lon": 138.28161
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        }
+      ],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "BlueDot",
+      "sourceName": ""
+    },
+    {
+      "articleId": "aHR0cHM6Ly9wcnRpbWVzLmNvbS9tYWluL2h0bWwvcmQvcC8wMDAwMDAxMzMuMDAwMDA3NzU0Lmh0bWw=",
+      "headline": "【クリスマスに、ワクチンさえ届かない子どもたち】世界で広がるはしかの流行から、ちいさな命を守りたい～わずか260円でできる、子どもたちへのワクチンのプレゼント～",
+      "headlineTranslated": "【Children Who Can’t Even Get Vaccines at Christmas】Protecting Little Lives from Measles Outbreaks Spreading Worldwide—A Gift of Vaccines for Children for Just 260 Yen.",
+      "summary": "A Christmas fundraising campaign by Japan Committee Vaccines for the World’s Children (JCV) will provide vaccines and related equipment to children in Myanmar, Laos, Bhutan, and Vanuatu. The appeal highlights measles outbreaks spreading internationally, including in Australia and Papua New Guinea near Vanuatu; measles is highly contagious, has no specific cure, and can cause fatal complications such as pneumonia and encephalitis. An MMR vaccine dose, protecting against measles, mumps, and rubella, costs about 260 yen. JCV says its support for Vanuatu, begun in 2010 at the government’s request, has supplied vaccine quantities equivalent to 17.5 million polio doses over 16 years; under-five mortality per 1,000 births has fallen by more than 30%. JCV reports donating about 117.5 million yen in vaccines and equipment to the four countries in 2026. It cites 4,000 child deaths daily from vaccine-preventable diseases worldwide.",
+      "summaryOriginal": "A Christmas fundraising campaign by Japan Committee Vaccines for the World’s Children (JCV) will provide vaccines and related equipment to children in Myanmar, Laos, Bhutan, and Vanuatu. The appeal highlights measles outbreaks spreading internationally, including in Australia and Papua New Guinea near Vanuatu; measles is highly contagious, has no specific cure, and can cause fatal complications such as pneumonia and encephalitis. An MMR vaccine dose, protecting against measles, mumps, and rubella, costs about 260 yen. JCV says its support for Vanuatu, begun in 2010 at the government’s request, has supplied vaccine quantities equivalent to 17.5 million polio doses over 16 years; under-five mortality per 1,000 births has fallen by more than 30%. JCV reports donating about 117.5 million yen in vaccines and equipment to the four countries in 2026. It cites 4,000 child deaths daily from vaccine-preventable diseases worldwide.",
+      "publishedTimestamp": "2026-12-23T07:47:00+00:00",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000000133.000007754.html",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles",
+        "Mumps",
+        "Poliomyelitis",
+        "Rubella",
+        "Unknown Encephalitis"
+      ],
+      "locations": [
+        {
+          "name": "Lao People's Democratic Republic",
+          "lat": 18.0,
+          "lon": 105.0
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        },
+        {
+          "name": "Commonwealth of Australia",
+          "lat": -25.0,
+          "lon": 135.0
+        },
+        {
+          "name": "Independent State of Papua New Guinea",
+          "lat": -6.0,
+          "lon": 147.0
+        },
+        {
+          "name": "Union of Burma",
+          "lat": 21.0,
+          "lon": 96.0
+        },
+        {
+          "name": "Kingdom of Bhutan",
+          "lat": 27.5,
+          "lon": 90.5
+        },
+        {
+          "name": "Republic of Vanuatu",
+          "lat": -16.0,
+          "lon": 167.0
+        }
+      ],
       "prefectures": [
         "全国（都道府県不明）"
       ],
-      "dataSource": "Google News",
-      "sourceName": "www.razonysaber.com"
+      "dataSource": "BlueDot",
+      "sourceName": ""
     },
     {
       "articleId": "gnews_3da600520b789520",
@@ -74,25 +149,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "CNN.co.jp"
-    },
-    {
-      "articleId": "gnews_8dd6e6442aaa518c",
-      "headline": "麻疹患者が記録的な急増を見せ、米国は対応に備えている。 - Vietnam.vn",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T02:01:50+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NS1MxMzNGTWFDUHNYR1hYM0tJbGt0TUh3Ul8zc0pVQlZPV1BMMWJJaDNKUHFCMXQ3SXN2eGZYbkl2ZUF6Ynd4VGFaYUx5VXk5allobEk2VlBWb2JxYks4Vkt2UjMxNzJELUE1UXc1Nlk0RzFHTEV0WFZkOHg?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Vietnam.vn"
     },
     {
       "articleId": "gnews_691b37bd428ebd6b",
@@ -323,9 +379,9 @@
         }
       ],
       "prefectures": [
-        "京都府",
         "愛知県",
-        "長野県"
+        "長野県",
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -389,8 +445,8 @@
         }
       ],
       "prefectures": [
-        "京都府",
-        "長野県"
+        "長野県",
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -512,13 +568,13 @@
       "sourceName": "日テレNEWS NNN"
     },
     {
-      "articleId": "gnews_2fc54986cb2a2676",
-      "headline": "「はしか」感染者が県内8施設を訪問 県が感染の恐れがある時間帯を公表、発熱や発疹に注意呼びかけ＜新潟＞ - Yahoo!ニュース",
+      "articleId": "gnews_49cf5b85e9defd1b",
+      "headline": "はしか患者が新潟県内の飲食店やスーパーなど8施設を利用 同じ時間帯の利用者に注意呼び掛け（ＢＳＮ新潟放送） - Yahoo!ニュース",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-18T02:19:01+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oZXkwRERJa3JBZFo5eXNqUzFwTDFFOHoxQ0VYMXNjRmlOOHI4WGFZZUtfY3FnT0hVeXVmUkg2QzA5SjQwTUhHYlF4OGVvdkNZd1U0dGlsSUVvbnd4bmdEOVJmTFNzWTh4X2hValJjbDJ0VkhXcUgtWVRKNHhkVVE?oc=5",
+      "publishedTimestamp": "2026-12-18T01:02:14+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RcWpxNXF3VkxsN0JNTDUtNmxwcTEta1p4YkozOHNzN3ljaHljVkRKZEM0X21oMmd1N3NQOVZPdDY0aklwZ3Q0TGdVX1MyTUJ4RU9GMUhQMVVEdS1CUVl6XzJrRGlvR3FQaTh4UG5fVnZ1dW8zV1U4ZzJqT2tyQW8?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
@@ -723,7 +779,7 @@
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-16T06:40:00+00:00",
+      "publishedTimestamp": "2026-12-16T08:00:00+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EUllNWEk3eHJwSXRNWXdDTEE3Q1RGTFAxeEV1S05OOFdXd2xGemIzNE02Yk5ySHNSWFhYUmJlUjgwa2ZXYXpEMnNOT245bndvZUNVNkVDUFFVU1NmZURPalZoRVFUUzRzMXc0NU1OWVluM1pyUVVaVlVfdEpfWk0?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
@@ -735,6 +791,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Yahoo!ニュース"
+    },
+    {
+      "articleId": "gnews_3aa4761322ebbf14",
+      "headline": "20代男性が麻しん＝はしかに感染 列車で移動しスーパーも利用 不特定の人と接触している可能性 麻しんウイルスは非常に感染力が強いとして松本市が注意を呼びかけ 長野 - TBS NEWS DIG",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-16T07:54:10+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MVTljQUczdlR4cVhDUnllZTZ0ZlRIeFFQUUlFQVNmR2dqQVNFdExnMUwyOEs2OW9GeU1SLWV3X2kwbUI2NGg2alBPaHVWU3FyaXJ5ZGM2MzMwZ3NLM0cw?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "TBS NEWS DIG"
     },
     {
       "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNTkzNTk=",
@@ -770,25 +845,6 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_78837b12b0fe3ae0",
-      "headline": "20代男性が麻しん＝はしかに感染 列車で移動しスーパーも利用 不特定の人と接触している可能性 麻しんウイルスは非常に感染力が強いとして松本市が注意を呼びかけ 長野 - TBS NEWS DIG",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-15T09:28:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EUFE4bmU5NjFxM3Z4Z1BwRFFuWmh2YlZvR1piX19JOXk4RDZuYXlUbXRVTkZoOEp0WFZjaWNPak9oWGR2a1lEdjJPQU0tSHJMelFPSm5LYw?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "TBS NEWS DIG"
     },
     {
       "articleId": "gnews_95b4e64fe4feb3b3",
@@ -953,8 +1009,8 @@
         }
       ],
       "prefectures": [
-        "東京都",
-        "神奈川県"
+        "神奈川県",
+        "東京都"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -1022,63 +1078,6 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_11cdfd5896ace0e3",
-      "headline": "医療 ＞ 感染症・疾病関連 ＞ 麻しん関連 ＞ 麻しん最新情報（令和8年11月24日更新） - WAM NET",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-24T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wQklwakcySmF0anRZbGNHV2NjbnhRM210OVFXem9aaEVfZDYyUmtiWEd4SDdaTmpva0RUSW9sc1ozQk1HOEtDZ0JIQmpuV1RicUJ6MXA2QU1rU2pMekV5b3JWSGJ2eHhPbG9mYmZSa0RFbkE?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "WAM NET"
-    },
-    {
-      "articleId": "gnews_cef0737c0751681d",
-      "headline": "【医療従事者の皆様へ】麻しん発生報告数の増加に伴う注意喚起について（協力依頼） - 札幌市",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-24T02:21:45+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4ZmY3QVJnTHNzUThhdExNdmFmVXVHa0VKS2pOZHotR1Qxb1UtcHFwZGQ4ZDhiU1lqYnQxbmFsalZsYi1rYVhGWFRzdm9pdFRVdl8xZl9ZNA?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "北海道"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "札幌市"
-    },
-    {
-      "articleId": "gnews_35dda9cf5e092d43",
-      "headline": "乾燥弱毒生麻しん風しん混合ワクチンの今後の供給見通し等について - 札幌市",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-11-24T02:01:20+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SNlkwRHpocEVBWnloUnBIWm1yRFZIS3ExZDFzajBnUk5jdDIxV3pwYXA0LWFUVEItcG5VMndPNll3VlMwSzBmWFktVE5UYXVUdTRIUEdoUQ?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "北海道"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "札幌市"
     }
   ]
 }
