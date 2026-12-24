@@ -1,20 +1,19 @@
 {
-  "generated_at": "2026-12-24T09:03:22.025936+00:00",
+  "generated_at": "2026-12-24T21:02:44.123930+00:00",
   "date_range": {
     "start": "2026-11-24",
     "end": "2026-12-24"
   },
-  "total_articles": 40,
+  "total_articles": 36,
   "prefecture_summary": {
     "全国（都道府県不明）": 14,
-    "長野県": 11,
+    "長野県": 9,
     "新潟県": 9,
     "山梨県": 2,
-    "愛知県": 1,
     "京都府": 2,
-    "東京都": 2,
-    "埼玉県": 1,
-    "神奈川県": 2
+    "愛知県": 1,
+    "神奈川県": 2,
+    "東京都": 1
   },
   "articles": [
     {
@@ -238,25 +237,6 @@
       "sourceName": "Yahoo!ニュース"
     },
     {
-      "articleId": "gnews_31910e5d25ebfc50",
-      "headline": "男性3人が麻しん（はしか）に感染 いずれも20代 不特定多数と接触した可能性 長野県などが注意呼びかける 現在は同じ施設を利用しても感染の恐れ無し - FNNプライムオンライン",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T09:51:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85YTFTZFU1WXVSS0FIZ3dQVUJ5cTdCQzhOV2M3VEpmWldzell0ZlotZkI2NWtlX1ZHcHY0TnRacC1fRVlZekEyMm56c0VZUQ?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "FNNプライムオンライン"
-    },
-    {
       "articleId": "aHR0cHM6Ly9uZXdzLm50di5jby5qcC9uL3licy9jYXRlZ29yeS9zb2NpZXR5L3lzOGIwMzViMWFmNDAzNGVlNWIwNTYzZTM1YWNjNTA5ZWM=",
       "headline": "はしか感染者が北杜市の2施設利用 今月12日午後 同時間帯の利用者は注意を 山梨（2026年12月19日掲載）｜YBS NEWS NNN",
       "headlineTranslated": "Measles Case Visits Two Facilities in Hokuto City on the Afternoon of the 12th; Visitors During the Same Time Period Urged to Take Precautions — Yamanashi (Published December 19, 2026) | YBS NEWS NNN",
@@ -379,9 +359,9 @@
         }
       ],
       "prefectures": [
+        "京都府",
         "愛知県",
-        "長野県",
-        "京都府"
+        "長野県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -445,30 +425,11 @@
         }
       ],
       "prefectures": [
-        "長野県",
-        "京都府"
+        "京都府",
+        "長野県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_a6c5808f61778d77",
-      "headline": "20代の男性2人が麻しん（はしか）に感染 海外からの帰国後に発症 不特定多数と接触の可能性 県が立ち寄った店などを公表し注意喚起 現在は施設を利用しても感染の恐れ無し【長野】 - FNNプライムオンライン",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T04:58:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84VEtlRlIzNDJIOWRrTjU2NmwxZmdYbEVLek5nb3doVEdfMDlTdkI3MVBIenJzRDhacGl0Y0M0c1NPd0Q1Mk1jbDlyX1o3Zw?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "FNNプライムオンライン"
     },
     {
       "articleId": "aHR0cHM6Ly9uYW5kZW1vbmFpLnB3LzIwMjYvMTIvMTgvJUUzJTgwJTkwJUU2JTk2JUIwJUU2JUJEJTlGLSVFMyU4MSVBRiVFMyU4MSU5NyVFMyU4MSU4QiVFMyU4MCU5MSVFMyU4MiVCOSVFMyU4MyVCQyVFMyU4MyU5MSVFMyU4MyVCQyVFMyU4MiU4NCVFOSVBMyVCMiVFOSVBMyU5RiVFNSVCQSU5NyVFMyU4MSVBQSVFMyU4MSU=",
@@ -734,44 +695,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "にいがた経済新聞"
-    },
-    {
-      "articleId": "gnews_e5b30407ed2f9682",
-      "headline": "麻しんの流行状況（東京都 2026年） - 東京都感染症情報センター",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zQkNpSERwcXc4bEtwQ1ZLZnRKZ25wcWI3UUF0anZRbnpIQmhwclZmS1FtcW5kYm53aU1uUENZeWl4NjBkZEhxOWpvdmk0TTYwUU5BOFpwbUJNd0xrcFQ2Rng0NXpvbmg3UkRNSWtIVQ?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "東京都"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "東京都感染症情報センター"
-    },
-    {
-      "articleId": "gnews_6116279325948e5e",
-      "headline": "麻しん及び風しん流行情報 - 埼玉県",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-16T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GMkltaVQ0OWVFbVpXV1JYZGR0cXYxNGlIYktTYkItMnF5cURpdzEwQlNrLVl4amdfVWRCMXdGSkRTV2h5Z0hDcjZLdUowSGREWkdCcmctVmhZRGFmU3E2clBSY1pfQnhYUUJkWHdR?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "埼玉県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "埼玉県"
     },
     {
       "articleId": "gnews_bac6f69a036c7cd2",
