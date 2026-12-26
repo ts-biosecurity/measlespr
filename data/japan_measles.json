@@ -1,21 +1,40 @@
 {
-  "generated_at": "2026-12-26T09:03:07.577583+00:00",
+  "generated_at": "2026-12-26T21:02:17.148007+00:00",
   "date_range": {
     "start": "2026-11-26",
     "end": "2026-12-26"
   },
-  "total_articles": 47,
+  "total_articles": 49,
   "prefecture_summary": {
-    "全国（都道府県不明）": 25,
-    "長野県": 12,
+    "全国（都道府県不明）": 27,
+    "長野県": 11,
+    "神奈川県": 3,
     "新潟県": 7,
     "山梨県": 1,
-    "京都府": 2,
     "愛知県": 1,
-    "東京都": 1,
-    "神奈川県": 2
+    "京都府": 2,
+    "東京都": 1
   },
   "articles": [
+    {
+      "articleId": "gnews_5850b7fb770ddb96",
+      "headline": "グリフィン氏：米国の麻疹感染者数が1万人を突破、CDC計画は「予防接種」を上位3本柱から外す - BigGo ファイナンス",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-26T06:08:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YT1U0NjUxa3Qxd05hTjlMZEl2ZWQxNG5sUTB5ZGx0UURjdGlTb2tib2NHS0ZONjBROXFVTTFlQVRFcUNTUmFHU3M3cFAxLU56b29UbjA3cVhEQQ?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "BigGo ファイナンス"
+    },
     {
       "articleId": "gnews_a63356ce307999bf",
       "headline": "TWiV 1386：ダニエル・グリフィン医師による臨床アップデート｜This Week in Virology - BigGo ファイナンス",
@@ -359,8 +378,27 @@
       "sourceName": "Yahoo!ニュース"
     },
     {
-      "articleId": "gnews_561178e71912829e",
-      "headline": "キング郡の子供2人で麻疹の新たな症例が確認された。 - Public Health Insider",
+      "articleId": "gnews_98ec1dc6f369f1bf",
+      "headline": "川崎市風しん対策事業 - 川崎市",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-22T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3RE5jVDlreExqMzVKR3FBOURRZUhDcTYzMElCVFhxcV9uQ0oyYUJsQjd1MllYb2t3Vl9GNl9ZbXhrTXNCc1dtTEZJTVRfQl9GV0plRlgwQUMwOE11RHhVSGdhdw?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "神奈川県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "川崎市"
+    },
+    {
+      "articleId": "gnews_91dfc2d1c2f0cf3e",
+      "headline": "キング郡の子供2人で麻疹の新たな症例が確認された。 - public health insider",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
@@ -375,26 +413,7 @@
         "全国（都道府県不明）"
       ],
       "dataSource": "Google News",
-      "sourceName": "Public Health Insider"
-    },
-    {
-      "articleId": "gnews_eef4d3b1ef46d7f4",
-      "headline": "WHO chief urges humanitarian truces as violence hampers Ebola response - Reuters",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-21T06:09:38+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SZF9SS0Z2RHNiT0dTZGpZXzBvT0dkaGFwWFhuN2V0OVBHRFUxaFJ4dEJSaGR3ZEdyWlpRaFFybVBvZWhiQ21UWllyMVhJUHB5X3hpaGl2dmFMdV9mNVJPYVRCeERfLUlGbjBJ?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Reuters"
+      "sourceName": "public health insider"
     },
     {
       "articleId": "gnews_3b5e0d3b98bf2024",
@@ -444,25 +463,6 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_28591ddc2f674f0d",
-      "headline": "男性3人が麻しん（はしか）に感染 いずれも20代 不特定多数と接触した可能性 長野県などが注意呼びかける 現在は同じ施設を利用しても感染の恐れ無し（NBS長野放送） - Yahoo!ニュース",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T09:55:01+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfQldvNGI1eXRYTWVNODdhbm9WTU9fNDI5dXZfTi1qRVF0OS10ZVZVbVMxNTVIUHNnc0pJWDl3Vjk1di1QOXRURlo4ZzhaczB2NTVjZVBVTDQ2azZTVVVmdUcyck16NkluUHFvTnU0a0ZndExveXZ4OHFueHZDcW8?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Yahoo!ニュース"
     },
     {
       "articleId": "gnews_580f19be82ab7a99",
@@ -606,8 +606,8 @@
         }
       ],
       "prefectures": [
-        "京都府",
         "愛知県",
+        "京都府",
         "長野県"
       ],
       "dataSource": "BlueDot",
@@ -679,25 +679,6 @@
       "sourceName": ""
     },
     {
-      "articleId": "gnews_631c0f9bb0935d9d",
-      "headline": "20代の男性2人が麻しん（はしか）に感染 海外からの帰国後に発症 不特定多数と接触の可能性 県が立ち寄った店などを公表し注意喚起 現在は施設を利用しても感染の恐れ無し【長野】（NBS長野放送） - Yahoo!ニュース",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T05:05:02+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96RTJianVLaURtY0EzU0M5Q0VLaklZb3c5N09TQWtoSjNjUHFja3ZmcDh6a1BmekY2ZzFlYlhlSTR0bDBZdERkbXZoZkhiNWhZakR3QWtNWWI5UUp6ZDVUT25ORm5MUzBQU1I1ZHhqczVMaTRldHBteDdBOGl1Y0k?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Yahoo!ニュース"
-    },
-    {
       "articleId": "gnews_d5393a36efaec892",
       "headline": "TWiV 1384：ダニエル・グリフィン医師による臨床アップデート｜This Week in Virology - BigGo ファイナンス",
       "headlineTranslated": "",
@@ -715,6 +696,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "BigGo ファイナンス"
+    },
+    {
+      "articleId": "gnews_6ebab7ebb959432d",
+      "headline": "20代の男性2人が麻しん（はしか）に感染 海外からの帰国後に発症 不特定多数と接触の可能性 県が立ち寄った店などを公表し注意喚起 現在は施設を利用しても感染の恐れ無し【長野】 - NBS 長野放送",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T04:58:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XZ1pKOEF2S09ZNXB6Xzc0X0JUcmdVWFNndzdwSkVMNmc2cFZualVOOWpDN1pKSnE3bHpqVXF4U0xkQTN5ZzdmT1Jra2l6NVQxZnkwdEFqQWhpaFRDVEE?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "NBS 長野放送"
     },
     {
       "articleId": "aHR0cHM6Ly9uYW5kZW1vbmFpLnB3LzIwMjYvMTIvMTgvJUUzJTgwJTkwJUU2JTk2JUIwJUU2JUJEJTlGLSVFMyU4MSVBRiVFMyU4MSU5NyVFMyU4MSU4QiVFMyU4MCU5MSVFMyU4MiVCOSVFMyU4MyVCQyVFMyU4MyU5MSVFMyU4MyVCQyVFMyU4MiU4NCVFOSVBMyVCMiVFOSVBMyU5RiVFNSVCQSU5NyVFMyU4MSVBQSVFMyU4MSU=",
@@ -795,13 +795,13 @@
       "sourceName": "Public Health Insider"
     },
     {
-      "articleId": "gnews_6316991a71e81e4f",
-      "headline": "麻しん（はしか）患者が感染可能期間に村上市や新発田市の8施設を訪問していたことが判明 県が施設を公表《新潟》 - 日テレNEWS NNN",
+      "articleId": "gnews_05d3fff8f8cc8fdb",
+      "headline": "麻しん（はしか）患者が感染可能期間に村上市や新発田市の8施設を訪問していたことが判明 県が施設を公表《新潟》 - Yahoo!ニュース",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-12-18T06:05:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdXhoaUM2NXJ1aHVsYU9SZ1Y4ZFZ2aDhOb2RyWkM0c0VQdDJuQ19ua0NfX0Z4MW1KYjJpU3p2ME9HTjR0cVFaM19zR0s4U01YT3QtX3lZQXFxaFZwc0pGUzd6dEFoUlZTSkZ4cUhPbUpsUDd2MUV6VzdsUjdfNXVNemRnZndGaXVr?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zc3JWRXJSLU1pa25QbzlmZkZCRjN3QS1LX2ZUMGp0UGJLX3ZsQk9ET1E3MU9GSjF2R2hPUFdyMXByQ0Z4eE9uR3ZjSFdMMnlJTEJScVVueFR5U29JbmdIeTB4UWRNZzdrSXUybkJ4blYwVzJ2NkJSNW04cE5Lblk?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
@@ -811,7 +811,7 @@
         "新潟県"
       ],
       "dataSource": "Google News",
-      "sourceName": "日テレNEWS NNN"
+      "sourceName": "Yahoo!ニュース"
     },
     {
       "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNjU4Njg=",
@@ -944,6 +944,25 @@
       "sourceName": "新潟日報"
     },
     {
+      "articleId": "gnews_688837ce5653526a",
+      "headline": "最大73％の免疫記憶が失われる……アメリカで急増中のはしか（麻しん）を、現代でも医療者が恐れるワケ（All About） - Yahoo!ニュース",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-17T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SRU9KWlBjZEZHQTVqWUVmdDAxSGhDXzNLanJyZHB0TGtmMlhueXpfN0gxRjNzbVBvaFVDbzdyYWp3RXU4ZHl2RTJ2ZmtQT1g5Si02Q0tsbWV6ZXFHSnR0Y0N0SlhZSnBPTWMxR3hTd1hVQ1VJX1RvMU1HU3RqYUE?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Yahoo!ニュース"
+    },
+    {
       "articleId": "gnews_bac6f69a036c7cd2",
       "headline": "20代男性が麻しん=はしかに感染 列車で移動しスーパーも利用 不特定の人と接触している可能性 麻しんウイルスは非常に感染力が強いとして松本市が注意を呼びかけ 長野（ＳＢＣ信越放送） - Yahoo!ニュース",
       "headlineTranslated": "",
@@ -1034,6 +1053,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "TBS NEWS DIG"
+    },
+    {
+      "articleId": "gnews_0f80329cde00af13",
+      "headline": "French protesters say tear gas disrupts their menstrual cycles - Reuters",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-15T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jcnJHTExRdkFhMjIxWGdrUzdqLVc1NUQ5ek16T0ZHSi0xQzMwY0VYZE1vMTRIanc0WDZmNkJ6Y0NYbHdWaVlLcFlfcTBJUEljYWZKMDRZbTlXbnVEeUo0NWhiSlV1RElOblFR?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Reuters"
     },
     {
       "articleId": "gnews_78896ea936a59afa",
@@ -1179,8 +1217,8 @@
         }
       ],
       "prefectures": [
-        "東京都",
-        "神奈川県"
+        "神奈川県",
+        "東京都"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
