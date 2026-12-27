@@ -1,40 +1,21 @@
 {
-  "generated_at": "2026-12-27T09:03:06.754921+00:00",
+  "generated_at": "2026-12-27T21:02:16.666686+00:00",
   "date_range": {
     "start": "2026-11-27",
     "end": "2026-12-27"
   },
-  "total_articles": 39,
+  "total_articles": 40,
   "prefecture_summary": {
     "全国（都道府県不明）": 18,
+    "東京都": 2,
     "長野県": 10,
     "神奈川県": 3,
     "新潟県": 7,
     "山梨県": 1,
     "愛知県": 1,
-    "京都府": 2,
-    "東京都": 1
+    "京都府": 2
   },
   "articles": [
-    {
-      "articleId": "gnews_5850b7fb770ddb96",
-      "headline": "グリフィン氏：米国の麻疹感染者数が1万人を突破、CDC計画は「予防接種」を上位3本柱から外す - BigGo ファイナンス",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-26T06:08:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YT1U0NjUxa3Qxd05hTjlMZEl2ZWQxNG5sUTB5ZGx0UURjdGlTb2tib2NHS0ZONjBROXFVTTFlQVRFcUNTUmFHU3M3cFAxLU56b29UbjA3cVhEQQ?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "BigGo ファイナンス"
-    },
     {
       "articleId": "aHR0cHM6Ly9tZWRpY2FsLm5pa2tlaWJwLmNvLmpwL2xlYWYvYWxsL2Jsb2cvZWRpdG9ycy8yMDI2MTIvNTk1NzE2Lmh0bWw=",
       "headline": "スシジャロ、麻疹、ショートスリーパー...あの話題はどうなった2026",
@@ -148,6 +129,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "Public Health Insider"
+    },
+    {
+      "articleId": "gnews_e5b30407ed2f9682",
+      "headline": "麻しんの流行状況（東京都 2026年） - 東京都感染症情報センター",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zQkNpSERwcXc4bEtwQ1ZLZnRKZ25wcWI3UUF0anZRbnpIQmhwclZmS1FtcW5kYm53aU1uUENZeWl4NjBkZEhxOWpvdmk0TTYwUU5BOFpwbUJNd0xrcFQ2Rng0NXpvbmg3UkRNSWtIVQ?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "東京都"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "東京都感染症情報センター"
     },
     {
       "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNzg4OTY=",
@@ -408,6 +408,25 @@
       "sourceName": "TBS NEWS DIG"
     },
     {
+      "articleId": "gnews_d338fb1a9565566e",
+      "headline": "新たに3人が麻しん=はしかに感染 いずれも海外への渡航歴がある20代男性 公共交通機関など利用 不特定多数の人との接触の可能性も 長野県などが注意呼びかけ 12月だけで4人目の感染確認（ＳＢＣ信越放送） - Yahoo!ニュース",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11NEE0MVB4UGJFamQ0eVNyQW9hVHdFU3YteGJHdkxWS3lyXzdnWDRJRm5zZ3F3T1R6Z1dEdUJlUXpwRlBnVXlKdUg0d0VHM0tVTG1XUkUtMFhpUFBJMVhtY2s1M20zR0s0bVVobk55TnR3bTV3VW44ck02TkJBR3c?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Yahoo!ニュース"
+    },
+    {
       "articleId": "gnews_725a0ee182d7f6b0",
       "headline": "20代男性3人「はしか」感染 海外からの帰国後に発症 不特定多数と接触の可能性【長野】（abn長野朝日放送） - Yahoo!ニュース",
       "headlineTranslated": "",
@@ -455,25 +474,6 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_d338fb1a9565566e",
-      "headline": "新たに3人が麻しん=はしかに感染 いずれも海外への渡航歴がある20代男性 公共交通機関など利用 不特定多数の人との接触の可能性も 長野県などが注意呼びかけ 12月だけで4人目の感染確認（ＳＢＣ信越放送） - Yahoo!ニュース",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T07:22:12+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11NEE0MVB4UGJFamQ0eVNyQW9hVHdFU3YteGJHdkxWS3lyXzdnWDRJRm5zZ3F3T1R6Z1dEdUJlUXpwRlBnVXlKdUg0d0VHM0tVTG1XUkUtMFhpUFBJMVhtY2s1M20zR0s0bVVobk55TnR3bTV3VW44ck02TkJBR3c?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Yahoo!ニュース"
     },
     {
       "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNjk2Mjc=",
@@ -531,8 +531,8 @@
       ],
       "prefectures": [
         "愛知県",
-        "長野県",
-        "京都府"
+        "京都府",
+        "長野県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -577,8 +577,8 @@
         }
       ],
       "prefectures": [
-        "長野県",
-        "京都府"
+        "京都府",
+        "長野県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -797,7 +797,7 @@
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-17T11:20:00+00:00",
+      "publishedTimestamp": "2026-12-17T08:00:00+00:00",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKYUUtSVdFV0RZVW5XVnRKZXlaZ2Z3YTloZXlCSWwwRzhIQ3cwalJveDdqS2NFejhWUzFncC1uNTlmdnN0T3RrU1FuVGNaMF8wODRUdEdIMV9HeEpxOEE?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
@@ -1046,11 +1046,30 @@
         }
       ],
       "prefectures": [
-        "神奈川県",
-        "東京都"
+        "東京都",
+        "神奈川県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
+    },
+    {
+      "articleId": "gnews_2122e1974da7c912",
+      "headline": "医療 ＞ 感染症・疾病関連 ＞ 麻しん関連 ＞ 麻しん最新情報（令和8年12月1日更新） - WAM NET",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-02T04:04:51+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QV2tmV29SWVVhenB5ZDhLZlZBVXoyOXJYYnN2NVhhWUNITi1DZXNjQk55aEEtdTFiVUZ6TmdiZGZpRkNvX05qN2pYSy0wR3g0YnIwN0EwcnhmakZEbVNrN0dEN2lueDdHam5UcnB5eE1RVE0?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "WAM NET"
     },
     {
       "articleId": "gnews_375f9da8db4b4886",
