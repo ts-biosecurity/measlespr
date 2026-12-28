@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T21:02:16.666686+00:00",
+  "generated_at": "2026-12-28T09:03:59.992213+00:00",
   "date_range": {
-    "start": "2026-11-27",
-    "end": "2026-12-27"
+    "start": "2026-11-28",
+    "end": "2026-12-28"
   },
-  "total_articles": 40,
+  "total_articles": 41,
   "prefecture_summary": {
     "全国（都道府県不明）": 18,
     "東京都": 2,
     "長野県": 10,
     "神奈川県": 3,
-    "新潟県": 7,
+    "新潟県": 8,
     "山梨県": 1,
     "愛知県": 1,
     "京都府": 2
@@ -150,6 +150,25 @@
       "sourceName": "東京都感染症情報センター"
     },
     {
+      "articleId": "gnews_a87f1467da53e56b",
+      "headline": "As measles roars back in richer nations, Romania points to a grim future - Reuters",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-23T08:44:06+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTGwwV2Y4TjgtbGI5UmJoTzJZNWtnSG9UZUVFd3ZvQzNVQmJfOXVxNGZsT2MxRW5IN2E1MngzaEpPckRQc2h4QTVqcjVPYVVzN0t3NHBYMTlOak9HSk4tZG54a2F5LW1CSy1V?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Reuters"
+    },
+    {
       "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNzg4OTY=",
       "headline": "【はしか】長野県内で15日～23日までに5人の患者確認、県が注意呼びかけ【インフルエンザ】2週連続で減少、県は引き続き「警報」出して対策呼びかけ",
       "headlineTranslated": "[Measles] Five cases confirmed in Nagano Prefecture between the 15th and 23rd; prefecture urges caution. [Influenza] Cases decline for second consecutive week; prefecture keeps its alert in place and urges preventive measures.",
@@ -243,25 +262,6 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_3da600520b789520",
-      "headline": "過去35年で最悪のはしか流行、排除国の再認定まで推定3～7年 米国 - CNN.co.jp",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T04:55:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmclJMNGxHdHViSUNUMldRX0FQNC1zcU1zMy1pTk5TNy1rZHF1NGt5S0xmdGtCNVFMRlp0N3E1Zm9LRTNsYkhPYk9jYl82MkxQ?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "CNN.co.jp"
     },
     {
       "articleId": "gnews_691b37bd428ebd6b",
@@ -530,9 +530,9 @@
         }
       ],
       "prefectures": [
+        "長野県",
         "愛知県",
-        "京都府",
-        "長野県"
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -577,8 +577,8 @@
         }
       ],
       "prefectures": [
-        "京都府",
-        "長野県"
+        "長野県",
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -641,6 +641,25 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
+    },
+    {
+      "articleId": "gnews_50f21f39704c97be",
+      "headline": "麻しん（はしか）に関する注意喚起について - 新潟市",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-18T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWGx5OUhhQkM1cldwODB4a2d3ZWtaNTY5M29Xb1l0MGFXanlYaVJWbmFFc25GZmFhbW41RTRRakpIWUdDaURVanFIekxjbXVwZkdLTFpaQ3MxdVdiUW1ZUzFQdDIzVXgtbW00Q254c3NwMlR5bE1xcmRsN1JsWGZveF9YbFFWdXYwMjc2UzBIbTkzdw?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "新潟県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "新潟市"
     },
     {
       "articleId": "gnews_2deeac5d5f6abf9c",
