@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-28T09:03:59.992213+00:00",
+  "generated_at": "2026-12-28T21:02:39.011998+00:00",
   "date_range": {
     "start": "2026-11-28",
     "end": "2026-12-28"
   },
   "total_articles": 41,
   "prefecture_summary": {
-    "全国（都道府県不明）": 18,
+    "全国（都道府県不明）": 19,
     "東京都": 2,
     "長野県": 10,
-    "神奈川県": 3,
     "新潟県": 8,
     "山梨県": 1,
+    "京都府": 2,
     "愛知県": 1,
-    "京都府": 2
+    "神奈川県": 2
   },
   "articles": [
     {
@@ -150,6 +150,25 @@
       "sourceName": "東京都感染症情報センター"
     },
     {
+      "articleId": "gnews_a75c098a80aca1b4",
+      "headline": "感染症情報について - 市川市公式Webサイト",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-24T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ekR4RlRZbEdnQmhPa1JKdTg4LUxVZnRLeXVsSUdSaTlZYnlIcEVwd1dJQ1RHMk9yUldZQURSMFBZZHlFb1ZOcTdtRkd6R19DeFNlSDFrVk5VZw?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "市川市公式Webサイト"
+    },
+    {
       "articleId": "gnews_a87f1467da53e56b",
       "headline": "As measles roars back in richer nations, Romania points to a grim future - Reuters",
       "headlineTranslated": "",
@@ -283,25 +302,6 @@
       "sourceName": "WAM NET"
     },
     {
-      "articleId": "gnews_98ec1dc6f369f1bf",
-      "headline": "川崎市風しん対策事業 - 川崎市",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-22T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3RE5jVDlreExqMzVKR3FBOURRZUhDcTYzMElCVFhxcV9uQ0oyYUJsQjd1MllYb2t3Vl9GNl9ZbXhrTXNCc1dtTEZJTVRfQl9GV0plRlgwQUMwOE11RHhVSGdhdw?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "神奈川県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "川崎市"
-    },
-    {
       "articleId": "gnews_91dfc2d1c2f0cf3e",
       "headline": "キング郡の子供2人で麻疹の新たな症例が確認された。 - public health insider",
       "headlineTranslated": "",
@@ -408,13 +408,13 @@
       "sourceName": "TBS NEWS DIG"
     },
     {
-      "articleId": "gnews_d338fb1a9565566e",
-      "headline": "新たに3人が麻しん=はしかに感染 いずれも海外への渡航歴がある20代男性 公共交通機関など利用 不特定多数の人との接触の可能性も 長野県などが注意呼びかけ 12月だけで4人目の感染確認（ＳＢＣ信越放送） - Yahoo!ニュース",
+      "articleId": "gnews_725a0ee182d7f6b0",
+      "headline": "20代男性3人「はしか」感染 海外からの帰国後に発症 不特定多数と接触の可能性【長野】（abn長野朝日放送） - Yahoo!ニュース",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-12-19T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11NEE0MVB4UGJFamQ0eVNyQW9hVHdFU3YteGJHdkxWS3lyXzdnWDRJRm5zZ3F3T1R6Z1dEdUJlUXpwRlBnVXlKdUg0d0VHM0tVTG1XUkUtMFhpUFBJMVhtY2s1M20zR0s0bVVobk55TnR3bTV3VW44ck02TkJBR3c?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DbG1KcTBIRE9VWWxwV25DckY3OFdFY1cyWTR0MFlOT19maGxTSDZDUW95eXJyOVFtNkM5cm1sTnAtbTFYSWRBRThYb1lWRlctY3lwSmhpYjlCWloxOHI0eTl1RVRvTDJSUWJ5UUFNTkE2UW5Zbk1HUlg4SEFpWTQ?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
@@ -427,13 +427,13 @@
       "sourceName": "Yahoo!ニュース"
     },
     {
-      "articleId": "gnews_725a0ee182d7f6b0",
-      "headline": "20代男性3人「はしか」感染 海外からの帰国後に発症 不特定多数と接触の可能性【長野】（abn長野朝日放送） - Yahoo!ニュース",
+      "articleId": "gnews_d338fb1a9565566e",
+      "headline": "新たに3人が麻しん=はしかに感染 いずれも海外への渡航歴がある20代男性 公共交通機関など利用 不特定多数の人との接触の可能性も 長野県などが注意呼びかけ 12月だけで4人目の感染確認（ＳＢＣ信越放送） - Yahoo!ニュース",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
       "publishedTimestamp": "2026-12-19T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DbG1KcTBIRE9VWWxwV25DckY3OFdFY1cyWTR0MFlOT19maGxTSDZDUW95eXJyOVFtNkM5cm1sTnAtbTFYSWRBRThYb1lWRlctY3lwSmhpYjlCWloxOHI0eTl1RVRvTDJSUWJ5UUFNTkE2UW5Zbk1HUlg4SEFpWTQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11NEE0MVB4UGJFamQ0eVNyQW9hVHdFU3YteGJHdkxWS3lyXzdnWDRJRm5zZ3F3T1R6Z1dEdUJlUXpwRlBnVXlKdUg0d0VHM0tVTG1XUkUtMFhpUFBJMVhtY2s1M20zR0s0bVVobk55TnR3bTV3VW44ck02TkJBR3c?oc=5",
       "originalLanguage": "JAPANESE",
       "diseases": [
         "Measles"
@@ -531,8 +531,8 @@
       ],
       "prefectures": [
         "長野県",
-        "愛知県",
-        "京都府"
+        "京都府",
+        "愛知県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
