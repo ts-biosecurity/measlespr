@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-30T21:02:42.911256+00:00",
+  "generated_at": "2026-12-31T09:03:19.387999+00:00",
   "date_range": {
-    "start": "2026-11-30",
-    "end": "2026-12-30"
+    "start": "2026-12-01",
+    "end": "2026-12-31"
   },
-  "total_articles": 38,
+  "total_articles": 36,
   "prefecture_summary": {
-    "全国（都道府県不明）": 18,
+    "全国（都道府県不明）": 17,
     "東京都": 3,
     "長野県": 8,
     "新潟県": 7,
     "山梨県": 1,
-    "京都府": 2,
     "愛知県": 1,
-    "神奈川県": 2
+    "京都府": 2,
+    "神奈川県": 1
   },
   "articles": [
     {
@@ -473,9 +473,9 @@
         }
       ],
       "prefectures": [
-        "京都府",
+        "愛知県",
         "長野県",
-        "愛知県"
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -520,8 +520,8 @@
         }
       ],
       "prefectures": [
-        "京都府",
-        "長野県"
+        "長野県",
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -1027,49 +1027,11 @@
         }
       ],
       "prefectures": [
-        "東京都",
-        "神奈川県"
+        "神奈川県",
+        "東京都"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_2122e1974da7c912",
-      "headline": "医療 ＞ 感染症・疾病関連 ＞ 麻しん関連 ＞ 麻しん最新情報（令和8年12月1日更新） - WAM NET",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T08:00:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QV2tmV29SWVVhenB5ZDhLZlZBVXoyOXJYYnN2NVhhWUNITi1DZXNjQk55aEEtdTFiVUZ6TmdiZGZpRkNvX05qN2pYSy0wR3g0YnIwN0EwcnhmakZEbVNrN0dEN2lueDdHam5UcnB5eE1RVE0?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "WAM NET"
-    },
-    {
-      "articleId": "gnews_375f9da8db4b4886",
-      "headline": "麻しん（はしか）について - 神奈川県",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-01T03:48:13+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZlpWUU8zLXQta2NjODlHZTdrS0FkcVZVZ1hmMzA4SXNodHJ2anhvZllMUzVJZUo5Y0NxNzhGSEVOOXlyNVY5RHIyN1RHSVNlZC0yVVNsaER5RG4wQkFWRGlRWVdfU29CUWpNQlgwMmtlNVNQXzZEcUQyVGQzUndLOElTYXg0UEROaGMwLVJvb3gxaDBQaHZKRTE3LUNBbW93enlicQ?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "神奈川県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "神奈川県"
     }
   ]
 }
