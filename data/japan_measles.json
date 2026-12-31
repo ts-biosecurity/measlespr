@@ -1,39 +1,76 @@
 {
-  "generated_at": "2026-12-31T09:03:19.387999+00:00",
+  "generated_at": "2026-12-31T21:02:23.777412+00:00",
   "date_range": {
     "start": "2026-12-01",
     "end": "2026-12-31"
   },
-  "total_articles": 36,
+  "total_articles": 35,
   "prefecture_summary": {
+    "東京都": 4,
     "全国（都道府県不明）": 17,
-    "東京都": 3,
-    "長野県": 8,
+    "長野県": 6,
     "新潟県": 7,
     "山梨県": 1,
-    "愛知県": 1,
     "京都府": 2,
+    "愛知県": 1,
     "神奈川県": 1
   },
   "articles": [
     {
-      "articleId": "gnews_b2da7f9a4ac25b88",
-      "headline": "米国ではしか急増、CDC集計で9,934件｜渡航前に確かめたい予防接種の回数 - innovaTopia",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-30T10:35:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jR1BkQ1pTSkRLSUVCSW5PdkFwLUNCT1ZtV2o3NHI4N2E0cWYzR1hKaWxNQzM5TGlaTjk4eXNXcm5QYWlSTms1QzlGT2s5TEZXV21jaFlJd0VOU0I5SHg0?oc=5",
+      "articleId": "aHR0cHM6Ly93d3cueW9taXVyaS5jby5qcC9lZGl0b3JpYWwvMjAyNjEyMzAtR1lUMVQwMDMzMy8=",
+      "headline": "はしかの排除　海外からの流入に警戒怠るな",
+      "headlineTranslated": "Measles Elimination: Remain Vigilant Against Importations from Abroad.",
+      "summary": "Japan reported 587 measles cases in 2026, twice the previous year’s total, with infections increasing mainly in urban areas including Tokyo. The article says imported virus appears to have fueled domestic spread. Japan was certified measles-free in 2015. The World Health Organization rescinded the United States’ elimination status in November 2026 after sustained transmission since 2025, amid declining vaccination coverage; Canada, the United Kingdom and Spain also lost their status since 2025. Japan’s routine two-dose vaccination schedule covers children at age one and before school entry, but coverage has remained in the low 90% range, below the 95% level cited as needed to make large outbreaks less likely. Measles can cause life-threatening encephalitis or pneumonia in children. People traveling to outbreak countries, and those around infants or pregnant women, are urged to check immunity and consider vaccination; municipalities are encouraged to support antibody testing.",
+      "summaryOriginal": "Japan reported 587 measles cases in 2026, twice the previous year’s total, with infections increasing mainly in urban areas including Tokyo. The article says imported virus appears to have fueled domestic spread. Japan was certified measles-free in 2015. The World Health Organization rescinded the United States’ elimination status in November 2026 after sustained transmission since 2025, amid declining vaccination coverage; Canada, the United Kingdom and Spain also lost their status since 2025. Japan’s routine two-dose vaccination schedule covers children at age one and before school entry, but coverage has remained in the low 90% range, below the 95% level cited as needed to make large outbreaks less likely. Measles can cause life-threatening encephalitis or pneumonia in children. People traveling to outbreak countries, and those around infants or pregnant women, are urged to check immunity and consider vaccination; municipalities are encouraged to support antibody testing.",
+      "publishedTimestamp": "2026-12-30T20:00:00+00:00",
+      "sourceUrl": "https://www.yomiuri.co.jp/editorial/20261230-GYT1T00333/",
       "originalLanguage": "JAPANESE",
       "diseases": [
-        "Measles"
+        "Measles",
+        "Unknown Encephalitis"
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "Tokyo Prefecture",
+          "lat": 35.6895,
+          "lon": 139.69171
+        },
+        {
+          "name": "Tokyo",
+          "lat": 35.6895,
+          "lon": 139.69171
+        },
+        {
+          "name": "United States",
+          "lat": 39.76,
+          "lon": -98.5
+        },
+        {
+          "name": "Japan",
+          "lat": 35.68536,
+          "lon": 139.75309
+        },
+        {
+          "name": "United Kingdom of Great Britain and Northern Ireland",
+          "lat": 54.75844,
+          "lon": -2.69531
+        },
+        {
+          "name": "Kingdom of Spain",
+          "lat": 40.0,
+          "lon": -4.0
+        },
+        {
+          "name": "Canada",
+          "lat": 60.10867,
+          "lon": -113.64258
+        }
+      ],
       "prefectures": [
-        "全国（都道府県不明）"
+        "東京都"
       ],
-      "dataSource": "Google News",
-      "sourceName": "innovaTopia"
+      "dataSource": "BlueDot",
+      "sourceName": ""
     },
     {
       "articleId": "aHR0cHM6Ly9tZWRpY2FsLm5pa2tlaWJwLmNvLmpwL2xlYWYvYWxsL2Jsb2cvZWRpdG9ycy8yMDI2MTIvNTk1NzE2Lmh0bWw=",
@@ -167,25 +204,6 @@
       ],
       "dataSource": "Google News",
       "sourceName": "市川市公式Webサイト"
-    },
-    {
-      "articleId": "gnews_a87f1467da53e56b",
-      "headline": "As measles roars back in richer nations, Romania points to a grim future - Reuters",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-23T08:44:06+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTGwwV2Y4TjgtbGI5UmJoTzJZNWtnSG9UZUVFd3ZvQzNVQmJfOXVxNGZsT2MxRW5IN2E1MngzaEpPckRQc2h4QTVqcjVPYVVzN0t3NHBYMTlOak9HSk4tZG54a2F5LW1CSy1V?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "全国（都道府県不明）"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "Reuters"
     },
     {
       "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNzg4OTY=",
@@ -340,6 +358,25 @@
       "sourceName": "Public Health Insider"
     },
     {
+      "articleId": "gnews_a87f1467da53e56b",
+      "headline": "As measles roars back in richer nations, Romania points to a grim future - Reuters",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-22T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTGwwV2Y4TjgtbGI5UmJoTzJZNWtnSG9UZUVFd3ZvQzNVQmJfOXVxNGZsT2MxRW5IN2E1MngzaEpPckRQc2h4QTVqcjVPYVVzN0t3NHBYMTlOak9HSk4tZG54a2F5LW1CSy1V?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Reuters"
+    },
+    {
       "articleId": "aHR0cHM6Ly93d3cubmlpZ2F0YS1uaXBwby5jby5qcC9hcnRpY2xlcy8tLzk2NDk0Nw==",
       "headline": "他県の麻疹（はしか）患者、発症直前に長岡市を訪問　県が注意喚起",
       "headlineTranslated": "Measles Patient from Another Prefecture Visited Nagaoka City Shortly Before Developing Symptoms; Prefecture Urges Caution",
@@ -368,25 +405,6 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_580f19be82ab7a99",
-      "headline": "男性3人が麻しん（はしか）に感染 いずれも20代 不特定多数と接触した可能性 長野県などが注意呼びかける 現在は同じ施設を利用しても感染の恐れ無し - NBS 長野放送",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T09:51:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4OVZiM0FKdHdzRmdiQXJXdlBRMF9xMDFDZGhPZnlJQ29kYUp5dlBjMzVMSkVSRDNvQWdieHZrNXNQSzk1ZUl4ZG9UZFRmVER5TTNteGNrQWQyd2czd2c?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "NBS 長野放送"
     },
     {
       "articleId": "aHR0cHM6Ly9uZXdzLm50di5jby5qcC9uL3licy9jYXRlZ29yeS9zb2NpZXR5L3lzOGIwMzViMWFmNDAzNGVlNWIwNTYzZTM1YWNjNTA5ZWM=",
@@ -473,9 +491,9 @@
         }
       ],
       "prefectures": [
+        "京都府",
         "愛知県",
-        "長野県",
-        "京都府"
+        "長野県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -520,30 +538,11 @@
         }
       ],
       "prefectures": [
-        "長野県",
-        "京都府"
+        "京都府",
+        "長野県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
-    },
-    {
-      "articleId": "gnews_6ebab7ebb959432d",
-      "headline": "20代の男性2人が麻しん（はしか）に感染 海外からの帰国後に発症 不特定多数と接触の可能性 県が立ち寄った店などを公表し注意喚起 現在は施設を利用しても感染の恐れ無し【長野】 - NBS 長野放送",
-      "headlineTranslated": "",
-      "summary": "",
-      "summaryOriginal": "",
-      "publishedTimestamp": "2026-12-19T04:58:00+00:00",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XZ1pKOEF2S09ZNXB6Xzc0X0JUcmdVWFNndzdwSkVMNmc2cFZualVOOWpDN1pKSnE3bHpqVXF4U0xkQTN5ZzdmT1Jra2l6NVQxZnkwdEFqQWhpaFRDVEE?oc=5",
-      "originalLanguage": "JAPANESE",
-      "diseases": [
-        "Measles"
-      ],
-      "locations": [],
-      "prefectures": [
-        "長野県"
-      ],
-      "dataSource": "Google News",
-      "sourceName": "NBS 長野放送"
     },
     {
       "articleId": "aHR0cHM6Ly9uYW5kZW1vbmFpLnB3LzIwMjYvMTIvMTgvJUUzJTgwJTkwJUU2JTk2JUIwJUU2JUJEJTlGLSVFMyU4MSVBRiVFMyU4MSU5NyVFMyU4MSU4QiVFMyU4MCU5MSVFMyU4MiVCOSVFMyU4MyVCQyVFMyU4MyU5MSVFMyU4MyVCQyVFMyU4MiU4NCVFOSVBMyVCMiVFOSVBMyU5RiVFNSVCQSU5NyVFMyU4MSVBQSVFMyU4MSU=",
@@ -622,6 +621,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "目黒区公式ウェブサイト"
+    },
+    {
+      "articleId": "gnews_992fc6b8fcf15775",
+      "headline": "キング郡の乳児に麻疹の症例が発生、シアトルのマドロナ地区とソド地区で感染の可能性あり - Public Health Insider",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-18T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEV6WWo1TGJpOGo1OEZMNDRETE9KMGNNTS1oQ1JKbFFzWDlQNXM0OEFVRlhGc3hSODJDb2Rzc1hJZjVQenBzeUtjWUZzTkF6ZHc4VC1lZmJ1R0NHLXlRUkpwTWxETkRIZlk3amM2V1B0TUVjc0JUdDRvYTBnVHVBem9tTlBBTVNrS0hRM2lsSGQzVDRiTnd5STNxeU9vbnRDV0hPdWptVkhFazVWa0dYODZaQkdOM0pvb28ySWllekp0LW1wdldIQkYwMFBrQ3l2LXRacFgxaXpSRmdpQlHSAeMBQVVfeXFMUFJpZkJlZWVHQjhTaXJYV2lxMlpBbFdNY09ycm1fWHZ3V1FFNXlDem12T2ZBSGw5TFZxZk9wazBSTWdUV01HeWRaUlBVa1hXQ1MwRHpIQXRSX3JCTVpTV0pnNC1fODZHeG44QVd1Wjl4LXBoVnNIc2NlOTAzdWE4ei1CQkVUTUcwVVhINXFIdVBoekE2WHBLLUFHQmlZazhneW5HMjU4U0cwenNraFpLVjFFaURPVW41bWE3UGZ4MGpfMW5lQ1RNNWpmUkNnQzVzbGZmOG1JaGMzOUd6NGo3QTFpakU?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "Public Health Insider"
     },
     {
       "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNjU4Njg=",
@@ -1027,8 +1045,8 @@
         }
       ],
       "prefectures": [
-        "神奈川県",
-        "東京都"
+        "東京都",
+        "神奈川県"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
