@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-31T21:02:23.777412+00:00",
+  "generated_at": "2027-01-01T09:03:16.609003+00:00",
   "date_range": {
-    "start": "2026-12-01",
-    "end": "2026-12-31"
+    "start": "2026-12-02",
+    "end": "2027-01-01"
   },
-  "total_articles": 35,
+  "total_articles": 37,
   "prefecture_summary": {
     "東京都": 4,
+    "神奈川県": 2,
     "全国（都道府県不明）": 17,
-    "長野県": 6,
+    "長野県": 7,
     "新潟県": 7,
     "山梨県": 1,
-    "京都府": 2,
     "愛知県": 1,
-    "神奈川県": 1
+    "京都府": 2
   },
   "articles": [
     {
@@ -71,6 +71,25 @@
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
+    },
+    {
+      "articleId": "gnews_98ec1dc6f369f1bf",
+      "headline": "川崎市風しん対策事業 - 川崎市",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-29T08:00:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3RE5jVDlreExqMzVKR3FBOURRZUhDcTYzMElCVFhxcV9uQ0oyYUJsQjd1MllYb2t3Vl9GNl9ZbXhrTXNCc1dtTEZJTVRfQl9GV0plRlgwQUMwOE11RHhVSGdhdw?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "神奈川県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "川崎市"
     },
     {
       "articleId": "aHR0cHM6Ly9tZWRpY2FsLm5pa2tlaWJwLmNvLmpwL2xlYWYvYWxsL2Jsb2cvZWRpdG9ycy8yMDI2MTIvNTk1NzE2Lmh0bWw=",
@@ -187,8 +206,8 @@
       "sourceName": "東京都感染症情報センター"
     },
     {
-      "articleId": "gnews_a75c098a80aca1b4",
-      "headline": "感染症情報について - 市川市公式Webサイト",
+      "articleId": "gnews_77247a7d6a245dc1",
+      "headline": "感染症情報について - 市川市",
       "headlineTranslated": "",
       "summary": "",
       "summaryOriginal": "",
@@ -203,7 +222,7 @@
         "全国（都道府県不明）"
       ],
       "dataSource": "Google News",
-      "sourceName": "市川市公式Webサイト"
+      "sourceName": "市川市"
     },
     {
       "articleId": "aHR0cHM6Ly9uZXdzZGlnLnRicy5jby5qcC9hcnRpY2xlcy8tLzMxNzg4OTY=",
@@ -407,6 +426,25 @@
       "sourceName": ""
     },
     {
+      "articleId": "gnews_580f19be82ab7a99",
+      "headline": "男性3人が麻しん（はしか）に感染 いずれも20代 不特定多数と接触した可能性 長野県などが注意呼びかける 現在は同じ施設を利用しても感染の恐れ無し - NBS 長野放送",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-19T09:51:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4OVZiM0FKdHdzRmdiQXJXdlBRMF9xMDFDZGhPZnlJQ29kYUp5dlBjMzVMSkVSRDNvQWdieHZrNXNQSzk1ZUl4ZG9UZFRmVER5TTNteGNrQWQyd2czd2c?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "長野県"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "NBS 長野放送"
+    },
+    {
       "articleId": "aHR0cHM6Ly9uZXdzLm50di5jby5qcC9uL3licy9jYXRlZ29yeS9zb2NpZXR5L3lzOGIwMzViMWFmNDAzNGVlNWIwNTYzZTM1YWNjNTA5ZWM=",
       "headline": "はしか感染者が北杜市の2施設利用 今月12日午後 同時間帯の利用者は注意を 山梨（2026年12月19日掲載）｜YBS NEWS NNN",
       "headlineTranslated": "Measles Case Visits Two Facilities in Hokuto City on the Afternoon of the 12th; Visitors During the Same Time Period Urged to Take Precautions — Yamanashi (Published December 19, 2026) | YBS NEWS NNN",
@@ -491,9 +529,9 @@
         }
       ],
       "prefectures": [
-        "京都府",
+        "長野県",
         "愛知県",
-        "長野県"
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -538,8 +576,8 @@
         }
       ],
       "prefectures": [
-        "京都府",
-        "長野県"
+        "長野県",
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -1045,8 +1083,8 @@
         }
       ],
       "prefectures": [
-        "東京都",
-        "神奈川県"
+        "神奈川県",
+        "東京都"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
