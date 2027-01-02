@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T21:02:13.725708+00:00",
+  "generated_at": "2027-01-02T09:02:34.241562+00:00",
   "date_range": {
-    "start": "2026-12-02",
-    "end": "2027-01-01"
+    "start": "2026-12-03",
+    "end": "2027-01-02"
   },
-  "total_articles": 37,
+  "total_articles": 38,
   "prefecture_summary": {
     "東京都": 4,
     "神奈川県": 2,
-    "全国（都道府県不明）": 17,
+    "全国（都道府県不明）": 18,
     "長野県": 7,
     "新潟県": 7,
     "山梨県": 1,
@@ -90,6 +90,25 @@
       ],
       "dataSource": "Google News",
       "sourceName": "川崎市"
+    },
+    {
+      "articleId": "gnews_f3d15ed0ec76ffd9",
+      "headline": "米CDCの麻疹対策計画に批判噴出 ケネディ長官の解任や捜査求める声も | スマートニュース - SmartNews",
+      "headlineTranslated": "",
+      "summary": "",
+      "summaryOriginal": "",
+      "publishedTimestamp": "2026-12-29T07:15:00+00:00",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQdkVDX1RXTWIyRG5ZRmVTWjVOSU5IOElCaWpidGNpb1pmVi1fTGp1YUJSQVNpN1ZkVzU4S2h5NDVZMnpGb1Q1QkZRYjVmVjJtOU9LdHdwNFU3X1dxQW9yQ2Q2dm1VSTh0X2cxV09SYmt6RXVvbUZqLTdCQkdEZ0pKMm9jNUlUNWR3UVhWTV9VN0hCTnVpNUkybjdPbFFHc1hULTltSG52cFRsTEt6R0pjYUI4Z3FqREFndlItdkNqN1lKd1JyMlZOM1ZCaTFHLW5jMGt3Z2V3M0oyZEtPVDRoSFl4dHBqelRtLXpwZVEwbWlOYkNqYXp4VHNPRGhKOHhIREQ5TmQyZE5CV1c4NENYTXctelBMR1NDbU04U29QOFhuZTh3R2JES0hpckNSTEJJbW5mNjlaQUh1am1tOEgwb21JUzhZbG5oYlNkQ0NERm9GS0xSWjNtRlN6UU4ycnZNdWJ3UkZnV2gwVHZmaDc4WE5HR3hwRHNvWkRPbnpxenlJSXdyaEc2NGtqcUNjVEdmaWppNUJjekxqM3Rxb1lhaUxUV0ZqM0VIVVJsTkJ5RExEdWpZR1VJWDdPNHNTMnRmdmU4VFFvZmZZdFdoLU1rY01BanJHVG5SbHYyUlpicnFZRkk?oc=5",
+      "originalLanguage": "JAPANESE",
+      "diseases": [
+        "Measles"
+      ],
+      "locations": [],
+      "prefectures": [
+        "全国（都道府県不明）"
+      ],
+      "dataSource": "Google News",
+      "sourceName": "SmartNews"
     },
     {
       "articleId": "aHR0cHM6Ly9tZWRpY2FsLm5pa2tlaWJwLmNvLmpwL2xlYWYvYWxsL2Jsb2cvZWRpdG9ycy8yMDI2MTIvNTk1NzE2Lmh0bWw=",
@@ -529,9 +548,9 @@
         }
       ],
       "prefectures": [
+        "長野県",
         "愛知県",
-        "京都府",
-        "長野県"
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
@@ -576,8 +595,8 @@
         }
       ],
       "prefectures": [
-        "京都府",
-        "長野県"
+        "長野県",
+        "京都府"
       ],
       "dataSource": "BlueDot",
       "sourceName": ""
